@@ -1,0 +1,70 @@
+MIT License components — CrewCore V3 payload
+============================================
+
+The following components distributed in the CrewCore V3 payload are licensed
+under the MIT License (full text below). None of them is modified by CrewCore.
+
+  - MonoMod.RuntimeDetour / MonoMod.Utils 22.5.1.1
+      Copyright (c) MonoMod contributors
+      https://github.com/MonoMod/MonoMod
+  - HarmonyX 2.10.2
+      Copyright (c) 2020-2022 Andreas Pardeike and contributors
+      https://github.com/BepInEx/HarmonyX
+  - Mono.Cecil 0.11.4 (Mono.Cecil, .Rocks, .Mdb, .Pdb)
+      Copyright (c) 2008 - 2015 Jb Evain, Copyright (c) 2008 - 2011 Novell, Inc.
+      https://github.com/jbevain/cecil
+  - SemanticVersioning
+      Copyright (c) 2020 Andreas Pardeike
+  - Microsoft .NET Runtime (android-arm64 runtime pack 10.0.11)
+      Copyright (c) .NET Foundation and Contributors
+      https://github.com/dotnet/runtime
+  - Microsoft.Extensions.Logging.Abstractions 6.0.1
+      Copyright (c) .NET Foundation and Contributors
+
+  Shipped since versionCode 79 under interopgen/, the generator that adapts the
+  mod to an Among Us update on the phone itself:
+
+  - Cpp2IL.Core, LibCpp2IL, WasmDisassembler and StableNameDotNet
+    2022.1.0-pre-release.21 (StableNameDotNet 0.1.0-pre-release.21)
+      Copyright (c) Samboy063 2019-2023
+      https://github.com/SamboyCoding/Cpp2IL
+  - Disarm 2022.1.0-master.99
+      Copyright (c) Samboy063 2022
+      https://github.com/SamboyCoding/Disarm
+  - AsmResolver 6.0.0-beta.5 (AsmResolver, .DotNet, .PE, .PE.File)
+      Copyright (c) Washi 2016-2025
+      https://github.com/Washi1337/AsmResolver
+  - AssetRipper.CIL 1.2.2
+      Copyright (c) 2025 ds5678
+      https://github.com/AssetRipper/AssetRipper.CIL
+  - AssetRipper.Primitives 3.2.0
+      Copyright (c) 2022-2025 ds5678
+      https://github.com/AssetRipper/AssetRipper.Primitives
+  - AssetRipper.Gee.External.Capstone 2.3.2 (Capstone.NET; managed wrapper only)
+      Copyright (c) Ahmed Garhy
+      https://github.com/ds5678/Capstone.NET
+  - Iced 1.21.0
+      Copyright (C) 2018-present iced project and contributors
+      https://github.com/icedland/iced
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,58 @@
+CORRESPONDING SOURCE, SUPPLIED WITH THIS APPLICATION
+(LGPL-2.1 section 6(a), LGPL-3.0 section 4, GPL-3.0 section 6)
+
+The complete Corresponding Source of the copyleft components distributed with
+this application is carried INSIDE this package. It is not an offer to send
+source on request, so nothing has to be asked for and nothing expires.
+
+The components this covers:
+
+  BepInEx v6.0.0-pre.2          LGPL-2.1-only
+  Il2CppInterop 1.4.6-ci.426    LGPL-3.0-only
+
+Il2CppInterop is LGPL-3.0-only, not GPL-3.0. An earlier version of this notice
+said GPL-3.0; it was measured from the LICENSE file alone, without COPYING.LESSER
+in view. The pinned checkout carries the FSF's canonical LGPLv3 layout - the
+GPLv3 text in LICENSE and the LGPLv3 additional permissions in COPYING.LESSER -
+and Directory.Build.props declares LGPL-3.0-only in the source tree itself. The
+LGPLv3 grants its permissions on top of the GPLv3, so a recipient needs BOTH
+texts, and both ship here:
+
+  licenses/Il2CppInterop-LGPL-3.0.txt   the LGPLv3 additional permissions
+  licenses/Il2CppInterop-GPL-3.0.txt    the GPLv3 base terms
+
+WHAT CREWCORE CHANGED, inside this package
+------------------------------------------
+  source/crewcore-modifications.zip
+
+That archive carries the statement of modification required by LGPL-2.1 section
+2(a), LGPL-3.0 and Apache-2.0 section 4(b), and the complete text of the one
+third-party source file CrewCore modified. It travels inside the application so
+it cannot go missing from a copy of it. It is deliberately NOT the corresponding
+source: a statement of changes does not satisfy the source obligation, and the
+full source is carried below.
+
+THE CORRESPONDING SOURCE, inside this package
+---------------------------------------------
+  source/crewcore-corresponding-source.zip
+
+It contains the pinned upstream source snapshots at the exact commits built, the
+one third-party file CrewCore modified, the build recipes that reproduce the
+shipped binaries, and every licence text.
+
+An APK is an ordinary ZIP archive. To take the source out, rename the file to
+.zip and open it, or run:
+
+  unzip -j CrewCore_ModLoader.apk assets/source/crewcore-corresponding-source.zip
+
+The same archive is also published beside the application as
+CrewCore-V3-source-offer.zip, byte for byte, for anyone who would rather not
+unpack an APK.
+
+WHAT IS NOT HERE, AND WHY THAT IS NOT AN OMISSION
+-------------------------------------------------
+CrewCore's own loader source - the Kotlin launcher, the managed host, the native
+engine and the plugins - is proprietary and is deliberately not included. The
+copyleft obligations in this product attach to the components named at the top of
+this file, and those are carried in full. Nothing here is licensed in a way that
+reaches CrewCore's own code.

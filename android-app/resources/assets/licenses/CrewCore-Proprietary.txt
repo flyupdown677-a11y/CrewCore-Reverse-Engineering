@@ -1,0 +1,21 @@
+CrewCore V3
+Copyright (c) 2026 CrewCore. All rights reserved.
+
+This application contains proprietary software authored by CrewCore. No licence
+to copy, modify, redistribute or incorporate it into another product is granted
+to anyone other than CrewCore. Unauthorised copying or redistribution infringes
+CrewCore's copyright and will be met with every remedy available, including
+notice-and-takedown procedures.
+
+An end user who obtains an official CrewCore build may install and run it on
+devices they own or control, for personal use.
+
+This application ALSO contains software owned by others, under their own terms,
+and this notice does not apply to it. The full inventory is beside this file in
+assets/licenses/, and the copyleft components - BepInEx (LGPL-2.1) and
+Il2CppInterop (LGPL-3.0) - carry the rights their licences grant you, including
+obtaining their corresponding source and relinking your own build of them. Those
+rights are not narrowed by anything above.
+
+Build origin: fe26cd1c-36ea-4e4b-b034-920cd463d4f1
+Permission beyond this notice: crewcore.online

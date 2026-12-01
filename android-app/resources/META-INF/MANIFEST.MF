@@ -1,0 +1,646 @@
+Manifest-Version: 1.0
+Built-By: Signflinger
+Created-By: Android Gradle 8.13.2
+
+Name: AndroidManifest.xml
+SHA-256-Digest: 6QsxFNjeQin1kN0LVoNjmx5KZeQmJkucSMyXZEdgR/A=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: 1Kx5zYrZuj6nzwYN5FzaTaidk0DhG+IRk+AQDhiq6Ps=
+
+Name: META-INF/version-control-info.textproto
+SHA-256-Digest: ONN3r6drY2Tlv1Uc9P/sGogaRhAqAEf1I/vxSODfaSg=
+
+Name: assets/FEATURE-MANIFEST.json
+SHA-256-Digest: MSIvfr9enN6jQ2yj9KNDfSFegXkMg+dBUQvl2DQVWSo=
+
+Name: assets/licenses/AtkinsonHyperlegible-OFL-1.1.txt
+SHA-256-Digest: 8y0is5CPytLIanQABhTsIuan9m6n6GfmFgJqJ669wUM=
+
+Name: assets/licenses/Baloo2-OFL-1.1.txt
+SHA-256-Digest: DtRsBaYZ9T2XFTaU5nJg8BWSaJhdALYps27dW35Pr+Q=
+
+Name: assets/licenses/Barlow-OFL-1.1.txt
+SHA-256-Digest: GG11DrSWpMF6djhfgr5q6irBzy3gdKgR1jeGzzdOpz8=
+
+Name: assets/licenses/BepInEx-LICENSE-LGPL-2.1.txt
+SHA-256-Digest: 8s7KSK8DPYrfM3qPlFPmM8+tEKH4yf7C5a5Votj/6VI=
+
+Name: assets/licenses/BouncyCastle-LICENSE-MIT.txt
+SHA-256-Digest: df3+9/Kc7M7HnYNfV2UrthVrbqEUYBSG4pL4M7zhiSE=
+
+Name: assets/licenses/CrewCore-Proprietary.txt
+SHA-256-Digest: peACUz/67xnOR7t6H6P2v4ROuZ60Bl6lC7vyhHdq85Y=
+
+Name: assets/licenses/Il2CppInterop-LICENSE-GPL-3.0.txt
+SHA-256-Digest: OXLcl0T2SZ8Pmy2/dmlvKuetivmyPd5m1q+Gyd+zaYY=
+
+Name: assets/licenses/Il2CppInterop-LICENSE-LGPL-3.0.txt
+SHA-256-Digest: 46mU2C5kSwOnkqkw9XQAJlhBL2JAf1/uCD8lVcXyMRg=
+
+Name: assets/licenses/Kotlin-stdlib-LICENSE-Apache-2.0.txt
+SHA-256-Digest: QwcOLU5TJoTeUhuIXzhdCEEDDvorGiC6+3YTOl4TecE=
+
+Name: assets/licenses/MIT-components.txt
+SHA-256-Digest: NfDbLLdhwYUnvFzqwNViBNCPB5IVMj453PKKRtOY5xU=
+
+Name: assets/licenses/dobby-LICENSE-Apache-2.0.txt
+SHA-256-Digest: QwcOLU5TJoTeUhuIXzhdCEEDDvorGiC6+3YTOl4TecE=
+
+Name: assets/licenses/dobby-NOTICE.txt
+SHA-256-Digest: LEq9zZsiL8zJM+6nuV9gcxQU0UQTPE+dpQoLzFLjgeg=
+
+Name: assets/licenses/dotnet-runtime-LICENSE.txt
+SHA-256-Digest: z8IfXovWVa6ZfuyRYTi3B7HSkLgycsAqlcn4IbjIcxA=
+
+Name: assets/licenses/dotnet-runtime-THIRD-PARTY-NOTICES.txt
+SHA-256-Digest: ZvHU5ElzGFUZu0qoqXGOsi/HryzFMuOunPxMEn7n/FQ=
+
+Name: assets/licenses/kotlin-stdlib-NOTICE.txt
+SHA-256-Digest: QMnAoz3wrWLm+jMzpm9gtLls8ojSZAfkJaDTqFNUUp0=
+
+Name: assets/licenses/source-offer.txt
+SHA-256-Digest: dVqQTPHp6w4u90tGJ5aVw7wIi9qXQB9iGvJ+J1HVfI4=
+
+Name: assets/payload/manifest-arm64-v8a.json
+SHA-256-Digest: JYDmd3snJlpKe66o3BgUfAKAPN0AQSz7L/r2KTJjIpI=
+
+Name: assets/payload/payload-arm64-v8a.zip
+SHA-256-Digest: ty97ePptvF4Bp8u2bOwGwIwcSzF+0dXvoMzHzHobqis=
+
+Name: assets/source/crewcore-corresponding-source.zip
+SHA-256-Digest: EZybxQ1BfU5s1IeeD9LXWOH8cYyjRIeEbX9p2dWrFAM=
+
+Name: assets/source/crewcore-modifications.zip
+SHA-256-Digest: kyHHcv15Ec+MVBhLMXgLfug/+q3UlzpAgq0z+WVsplo=
+
+Name: classes.dex
+SHA-256-Digest: f2AKNjFbkzSdgYph0Gkg9ZZ2yBJNNusLQdjI9rlv0qM=
+
+Name: kotlin-tooling-metadata.json
+SHA-256-Digest: N5ckdmrOfSp/wM8jGRs74FLqFfULi0Wj46iFyiu7A6o=
+
+Name: lib/arm64-v8a/libcrewcore_authbridge_google.so
+SHA-256-Digest: wQJnkMdVukr2aNCkItZdklgVBppoPw8OhkJOlC9KY8A=
+
+Name: lib/arm64-v8a/libcrewcore_fengine_v3.so
+SHA-256-Digest: 0KHkVvm8zYY2rmKP0aCvZ93MMFU0NlepqWC4eteRpsQ=
+
+Name: res/-F.webp
+SHA-256-Digest: p1R6erTbz3tNMjixbxcCEYi0eGq4f0UF5INozHhD5bo=
+
+Name: res/-K.webp
+SHA-256-Digest: 0NDrPmaoDdgBVdy9aktNOZAFiURi5qCL6bMrk+MX33s=
+
+Name: res/0P.webp
+SHA-256-Digest: wSxJ6mzGMxQmcAF4/X6vXs7hpHAOy25zVGwwNvmW8LQ=
+
+Name: res/0u.webp
+SHA-256-Digest: dv1P0F4aKPYRoU/grUTmScbfBDxUNWcc/2dFAJ1aj0A=
+
+Name: res/1T.webp
+SHA-256-Digest: Xe535lQzt//hlDzQigYKBmRlIGr3tvmqzFhTKh3sRew=
+
+Name: res/1e.xml
+SHA-256-Digest: 1HIIQYfFWxouBuykqfnstoMVZDbdl75oedIgS/6n//U=
+
+Name: res/22.webp
+SHA-256-Digest: JnznsuzXoqwaWl5p30gdRGW3i1Qoi/rNfcaTwpf/Dy8=
+
+Name: res/2G.webp
+SHA-256-Digest: Fs4ftdNlz/KLj50nJmL150RGkzFUHnmDQnKkTt9PLeI=
+
+Name: res/2I.webp
+SHA-256-Digest: Vf+Ozk0/ZzYw9iah/8SMfqIo8u6cKAGrxFTF2p/oDF0=
+
+Name: res/2T.webp
+SHA-256-Digest: 1XFMHDZnpnSw6Fr8LtQz0XKAYbDZKFRzRtbQRI1mits=
+
+Name: res/2V.webp
+SHA-256-Digest: 51Y+79syu5LCKTdz2DDGOHLsouXEnScFwaC6vFb+MB0=
+
+Name: res/3D.webp
+SHA-256-Digest: ERkggYijDrs9MQehaG5iKLFYo/LpuqmGP3iy8M1fHqY=
+
+Name: res/3b.wav
+SHA-256-Digest: lFnabD3JlopChpBuJ+Sd5tiKyBYYmJqmXhVBjTX7kRg=
+
+Name: res/4N.webp
+SHA-256-Digest: zdHbPX2nkycYUx+PEtby7QH5gUNyHwIc0UydmCxE1V8=
+
+Name: res/4j.webp
+SHA-256-Digest: U/S0LzcgSYw+2vAz1Tn3YwcYW6+Yt+cuzLSTZe09Dbw=
+
+Name: res/4j.xml
+SHA-256-Digest: /TlJbtqLXvj0YEN6O4bOrczKHD65H/kL3rvE3ZpmiZ0=
+
+Name: res/5A.webp
+SHA-256-Digest: GhwJHskN3fY0TojIMfTYtVjic+OocnSjd8SocMZBbmw=
+
+Name: res/5F.webp
+SHA-256-Digest: X2edVLmjIarGsT867miRSrfOuC0qwZZ31aa8Pm6Hx5M=
+
+Name: res/5I.webp
+SHA-256-Digest: OFjegvgKasSl2ZuzH6dvggRJ9xqySig7NHKzyMZCJ+8=
+
+Name: res/5r.xml
+SHA-256-Digest: wmjm/O465onbJaViatqCfrmUy5zHHC4gT7tWW/8qxjs=
+
+Name: res/6l.webp
+SHA-256-Digest: 2Lx42gzjYoOUBMdx6juGmj+YaQ1qLjopL2BDfdxV9Mg=
+
+Name: res/6r.webp
+SHA-256-Digest: BV5lIo1twTFiswn75eZXAjJUVknQrzPT6Pr6BFwauNk=
+
+Name: res/7R.webp
+SHA-256-Digest: 8SDnd0vWffqmlHg1/sE1Ta0OqMXhVXCbFtza43iTxvY=
+
+Name: res/7V.webp
+SHA-256-Digest: 35YVIrkGxNWklB2lWNN0KwIwqWwOgwhgJ1AvXhdjA1k=
+
+Name: res/8G.xml
+SHA-256-Digest: Py+5sXKc1yA0w8FcBnOmLJu7Yp8KMjIWSjgqHjGBEq8=
+
+Name: res/9Y.webp
+SHA-256-Digest: Gem9Db08lL8Y0LajR1/EqFNekCvFjxpzgyRjrY5t6NM=
+
+Name: res/9p.webp
+SHA-256-Digest: 9ogbO6lb/Kl/YUvKshqlQUP06Fl/hGnGkPH1ezkrTM8=
+
+Name: res/9x.wav
+SHA-256-Digest: yJRjhLOtKbsxvE3i/yD7YSWFqO823fl2bfajrnwXISA=
+
+Name: res/A4.wav
+SHA-256-Digest: blTsk2Y+FbuNwrBxCIq8UAoY+JdD4r8osznFnak0QvQ=
+
+Name: res/AI.webp
+SHA-256-Digest: 8wm8tsuz564Oa2iDFV9iw4Tg8AME7d3LudDsAHY3uEg=
+
+Name: res/AU.webp
+SHA-256-Digest: ggN1/zW6/SZo1ycZsMQmkErormo1CowH3DSp3NbYLe0=
+
+Name: res/BG.webp
+SHA-256-Digest: 08oicKGm5mgrVdmzvwAJ3x+W/8t6H5roTQGFn5de2v8=
+
+Name: res/BW.xml
+SHA-256-Digest: m9oRcOt1wEgJPPxaNspodOy8snqWU7Pvw9FJFN8l4xw=
+
+Name: res/Br.xml
+SHA-256-Digest: sbCYXdhhtCCtBOkYp4TBhij+5Vq6RaXloVFq8NuuUvw=
+
+Name: res/C5.webp
+SHA-256-Digest: TmDuWMsM8702X07BsqWHJJvmD5pOZFj0fRZnSQeamzo=
+
+Name: res/CN.webp
+SHA-256-Digest: oW/ru6iOCY5j1Nbn7jsHrTt38ufEMn0coydTlLmASbc=
+
+Name: res/CN.xml
+SHA-256-Digest: PSCWKdPFBfuKTT9aM5T1cgds68/VyXOa50486VzigWw=
+
+Name: res/CR.webp
+SHA-256-Digest: T6sHU+nKYNmxmX8k9O5mO23GXyGPOdt16KnJe8631cE=
+
+Name: res/Cu.wav
+SHA-256-Digest: v6md/3wIVqgZKj+NvkLbAuVbP9IfwLVVGaH6yL0BxVc=
+
+Name: res/D9.webp
+SHA-256-Digest: jqj+ziteWeHfDMjkG2ZxbhV/+CnaEmfLcaro3ppaqFE=
+
+Name: res/Dp.xml
+SHA-256-Digest: 8mjjGD8axeljg799GPn/Yh14CdQhyZIkAWPEqrkq+OU=
+
+Name: res/Ds.webp
+SHA-256-Digest: GvQeEDcN8st716LZtZiJ+ozQN5fY+SVpuD+56XT39c0=
+
+Name: res/ES.webp
+SHA-256-Digest: S6/YnyjyJQKzjFSLgZ2Wq8RR0YZebiSHrAbWcLNmul8=
+
+Name: res/ES1.webp
+SHA-256-Digest: OfcaEgTQLSGf8JxnSkJnFKZhXnPgpAWFqdfaovn80Co=
+
+Name: res/E_.webp
+SHA-256-Digest: 3OxDD8gZ7dtaZsWo/vrzzgGM1A60TGVLpGdB4HuKbyo=
+
+Name: res/En.webp
+SHA-256-Digest: 0cBd44HwbuLVwcllxFmpHiXyDmvW/fDY4Cmop+Cc9M8=
+
+Name: res/En.xml
+SHA-256-Digest: 9RV2Y445ID9Z6Vjb1r0UfU7iD/W3Tce6qeZqX/KXbaE=
+
+Name: res/FK.xml
+SHA-256-Digest: MTWgkTh2P4CXlxaoYjki207Ksryndx+Q3e3pGKqUNLI=
+
+Name: res/FO.webp
+SHA-256-Digest: AHrzPMdGmwvSv8iIsjuAAkZ2G4gU0TQbqleoe9Lc7z4=
+
+Name: res/FT.xml
+SHA-256-Digest: Uba1Zf8s8Z/6sxSNSSX2OBiRim8zC3b/oMDJAIE9baQ=
+
+Name: res/G1.webp
+SHA-256-Digest: opyBLQo8ZwypAoldpjgvnsE09czFk4aLHnNukvJ+2U8=
+
+Name: res/GC.webp
+SHA-256-Digest: 8GLZJz/bceHlfU7rO2+hrrEuD2PLzn13Y4czgH2m7as=
+
+Name: res/GG.webp
+SHA-256-Digest: qrcV0TyeZxfYN5i/PlCrJMLTKT+YaFnDyh0JngfzQiI=
+
+Name: res/GK.wav
+SHA-256-Digest: nzlmnm9QSLa6J8Iq3bAyUk6TzuuHaTrXW7csuDRi/Us=
+
+Name: res/H4.webp
+SHA-256-Digest: 25fcO1sJ4DRzrSA7qIhxDJtQlSEKw7uR5UWGAcqnolY=
+
+Name: res/HK.webp
+SHA-256-Digest: TjkkwB2iDF47+vCuqRKMCa54170JOykwTqviae4qLDk=
+
+Name: res/I1.webp
+SHA-256-Digest: VeCQCVgLC5rJWnlmmm8BuBEksMeYBh+8iiwKn9Dh0bo=
+
+Name: res/IZ.webp
+SHA-256-Digest: /GSgRLXjfAOHctxWT5RkerR6Q23XuX3Tvhc6lTZWuo8=
+
+Name: res/Ix.webp
+SHA-256-Digest: VwWYYcXjB3fv8aYK74ZjZhkalORPNET6HeF/DIrrvOw=
+
+Name: res/J7.webp
+SHA-256-Digest: yz/FddK4VFXUgBT2HnrrnJJSPqY0826Kq/yqUTVCnEU=
+
+Name: res/Jo.webp
+SHA-256-Digest: WPC2owWijEZGXKwnH9zzlmqBJ2A662ToNjp8vgEJo3w=
+
+Name: res/Ju.webp
+SHA-256-Digest: kTignsnl8+KeSUREe/KX+D2hwxPcQhuH+tskfoPuomQ=
+
+Name: res/KA.webp
+SHA-256-Digest: 2RG5MlXRzbVLV7hBRO+pduI/d0v9E/odCJSp/6JgCkA=
+
+Name: res/KG.webp
+SHA-256-Digest: YWpMloJV2zT3Si1JA+1rcg+dm0uzVcL5rff2Dkeq06Y=
+
+Name: res/Kn.webp
+SHA-256-Digest: X4lsasnCS6RYPYBiJA2sFMKZnuIlbp4jJst60zMv4/0=
+
+Name: res/LF.webp
+SHA-256-Digest: 9URLolDNg9PiWxaEbPadbESzAQygCAUU0pxgI3HLF2g=
+
+Name: res/LZ.webp
+SHA-256-Digest: k/q5bWRnKNunyPlBG9Od4kjCGGKwT0Br6VJZrGtGey8=
+
+Name: res/Lb.webp
+SHA-256-Digest: aQzkyYkc6R3UyzXacCUBIbqiD6nqnUg7L60PjNrxQ6U=
+
+Name: res/M9.xml
+SHA-256-Digest: AmLvC5lND3/fhMUs9MX493d+xRakGKmLjDCxRBRbXJ0=
+
+Name: res/MD.webp
+SHA-256-Digest: oWDm+df4zRPXqiYYJPG14q+ZQzDrht8Td/Ig+kBuwHk=
+
+Name: res/MN.webp
+SHA-256-Digest: GjdvBISqXjU00RH+mjU5rfIGDrGv1XR9ENOFy7GwPlM=
+
+Name: res/MU.webp
+SHA-256-Digest: 9rji44MLX+pAaWhRVkpauuAJv9nEY+rt9nwOU7rv6Ok=
+
+Name: res/MW.ttf
+SHA-256-Digest: HILrZu9hGTOeRKCWYrmL/oBpv29fofQJbzK+/7wEq3I=
+
+Name: res/Mi.webp
+SHA-256-Digest: R8S1bm8yCwhbBVU97Vcca/+9MHSiZSz42IDcxoApE5M=
+
+Name: res/N2.webp
+SHA-256-Digest: qL6qPgJVMCq7MyudVCy3UMSWPaPxJtVPWESqv4TRt38=
+
+Name: res/NA.xml
+SHA-256-Digest: zAJl0wcrGnccFp8AvlWCwezrXlzA9yADf2ria0WpIiw=
+
+Name: res/NT.wav
+SHA-256-Digest: YVe3WwKKnp7DS2xkyoOtPruG8rosKTk9CSfeHMIf6Ko=
+
+Name: res/Ne.webp
+SHA-256-Digest: yeNMpDTTlr9ta0AG+nhgyeS+Y6vlBiYHNLh708CqYjk=
+
+Name: res/OH.webp
+SHA-256-Digest: 901m6CZjL6TSJyr89qkSK4NksnSg5xVCMgwIIF7+MzU=
+
+Name: res/OX.webp
+SHA-256-Digest: WA9tepekx6gFVsZXXSli3ETetEiLv9sQSWWt5Vb29Xs=
+
+Name: res/Oc.webp
+SHA-256-Digest: D6/kIpuywwQ+yu0aEpAKaH/x2KHk3AXkMsy8+W2Q4Bg=
+
+Name: res/Oh.webp
+SHA-256-Digest: FyRcuRZSCsUA/KW+csFq/isnybZ6Cxbeb6iDbHwOIkE=
+
+Name: res/PE.webp
+SHA-256-Digest: z7cWL//c6Acp3GraaoBm9l/Y4ErtslKt0L25f998hTc=
+
+Name: res/Pf.webp
+SHA-256-Digest: 1a8ktJ3zg+oXRUsf7/xHD51aIUpuoqSzWCD7Xisefwg=
+
+Name: res/QP.wav
+SHA-256-Digest: qfYaGiIfqLR8e2mXBnTwFGzTB22dhKskwR1EDq+yiIg=
+
+Name: res/QW.webp
+SHA-256-Digest: 9Uym4qeJznxxTs7o9m/VhGzCh0km1yAP+0wDcYX9sYs=
+
+Name: res/Qu.webp
+SHA-256-Digest: gw2eanqTddnvro5cDjP2NN6K6qWliWkYv2KlmF3Cy4c=
+
+Name: res/Qw.webp
+SHA-256-Digest: CqYlg9yXu6SWyc3PrypZGKWfFyiqTu9X4rsvyn2nh+U=
+
+Name: res/Qy.webp
+SHA-256-Digest: uWOBDAeOzXgI0b0rJ6ikS/yTOACvB2GD8Kuj86BligE=
+
+Name: res/R3.webp
+SHA-256-Digest: ZSFknzp0jRccP35KrRJ94JcFAxcnakOO6ahe7Tb4izE=
+
+Name: res/RV.webp
+SHA-256-Digest: /VsEmXhuTSvkJMthMwvmxS79vedzh5GqvUSZFbIT1r4=
+
+Name: res/Rt.webp
+SHA-256-Digest: s6HS4BLx6p7s+DIcGM5zmokr4l4i1CuUACbTscgiQ90=
+
+Name: res/Sn.webp
+SHA-256-Digest: QOhbfQDikOeEQQQ5XoS7nYrsTeykLzBLzfQyODDsmbQ=
+
+Name: res/T2.webp
+SHA-256-Digest: 3G9T3kMAWKvI1qH+5oFYmlt50h43neL5Tw1+m/z2fVE=
+
+Name: res/T4.webp
+SHA-256-Digest: flEF6bl1cSfeOhKEMuAhuJw/lrzn3LT8nfc5QCT1Acc=
+
+Name: res/Tm.webp
+SHA-256-Digest: v8EqZe/c00nMthBqxtn0ZiDlxHDw/0+T8qjKkXVcAAo=
+
+Name: res/UO.webp
+SHA-256-Digest: ZDoOG4FfLSRWoXkJowEFW6Ogw+ET4mhL6bUbiJvRKuU=
+
+Name: res/UO1.webp
+SHA-256-Digest: 5RtnihtfkWVcRbeA2cawF8yETJ7bAUaPSZl/v+MdOKc=
+
+Name: res/V0.webp
+SHA-256-Digest: a6P5HNJ3P8kS1o+958RF5/6TXzhHh6f6iYRGgUGsjG0=
+
+Name: res/WG.xml
+SHA-256-Digest: 5HM0JLJaioo2Lcg02tCatGMOEKj5X0/uqldeShpblGo=
+
+Name: res/WQ.webp
+SHA-256-Digest: IduyGDJD85CHIvMaBckLaD1tVYCnMAh8Zia0+01jwkg=
+
+Name: res/Wd.webp
+SHA-256-Digest: yKGeTknaPM4mPN4wfURxBmbg8YeLjYh9XOycxSeGDPE=
+
+Name: res/Wt.wav
+SHA-256-Digest: rn8bdEsL3Ms75bMi8QaZbaoGIC4Z5tUOqt7R1kHda4I=
+
+Name: res/Xv.webp
+SHA-256-Digest: OT5DKVdvYw9LVLFOwcpIahXRQCgO+gqp8Gt6VMu/jSY=
+
+Name: res/Y-.webp
+SHA-256-Digest: jToj7br4JxstnbJ5NDW92cpYj0l3ozHXBXQQKy4cKCs=
+
+Name: res/YC.webp
+SHA-256-Digest: lump7wAzliXqRGrdeJOGp7Amj1EGKoStg5Oz2Vptfgk=
+
+Name: res/Yi.xml
+SHA-256-Digest: 18ahvya4cHIBgxN7xH8sKrbSRyUDQJSjgIu0UEMQFzs=
+
+Name: res/ZD.webp
+SHA-256-Digest: pbqnY9b2SDiiQn+pxjwJ5e5WGNpxvzFRyF9LNBU+rfk=
+
+Name: res/ZT.webp
+SHA-256-Digest: Sd/Unxx+nvKudAPS45uNGfPcK4G7QN96wG6SW+4Yxeg=
+
+Name: res/Zm.webp
+SHA-256-Digest: OQd0S74MQNxW0w5sxQzgDf2L080FMW9DitWzWqLe8fk=
+
+Name: res/Zu.wav
+SHA-256-Digest: gnZObWklKs3MJRDrStq0kPnGk1xzmgeTdXKqhtMNOVE=
+
+Name: res/_G.webp
+SHA-256-Digest: SCgXCdMCUII7+Tu54tScXWYWWBKS3+hQTlUev9uVDSI=
+
+Name: res/_Q.webp
+SHA-256-Digest: 3lkNuopWinncRlYKqbW93bZV5/ighwY6eVrxaNAtFKw=
+
+Name: res/ak.webp
+SHA-256-Digest: rzskkzrQF6RIwUgzVTyYj/AyqCxWrMDbQH2ZozvLwLQ=
+
+Name: res/b1.webp
+SHA-256-Digest: C4HbFw097jzzuE+sGcrjIWoyess9tU1caEjkxuRUMrs=
+
+Name: res/bq.webp
+SHA-256-Digest: OTisahYCJol8XymstzUp1cU9qwk7UlsfQ5Kks2T5adk=
+
+Name: res/bt.webp
+SHA-256-Digest: rTA7b3JwLzyMItb6eEXhMeEnDsQGQbcj232NC+qrfOY=
+
+Name: res/cu.webp
+SHA-256-Digest: QhNFtYJsMP4UnX6LWWhc/s4kMMFL0I9TaTwgIm/vvCI=
+
+Name: res/cw.webp
+SHA-256-Digest: E29PQaKw+l5HS6vLNetPAK2z3P19d4/OS0TMJ7FpprE=
+
+Name: res/dA.wav
+SHA-256-Digest: K9dBU6AF1C/fPTyWfGer+z8l+7c+quOy1CGj6+XRpas=
+
+Name: res/dx.webp
+SHA-256-Digest: jhbi5snRUbER4E1Qr4BXoTj367y7mxnr88Hsr7HAHlA=
+
+Name: res/es.xml
+SHA-256-Digest: F3KUbknymwKtJd3liH4hmiVzOmCcvRUbrPpC3OF7t28=
+
+Name: res/f4.webp
+SHA-256-Digest: 06ihdUEBDrEyAfcXft2UL0d5pjsGdU5FZ2qwEhJO9mU=
+
+Name: res/fP.webp
+SHA-256-Digest: EQN3SGXDXFyFIU1xvfC4NxujSQgJf5mLKulC250rbPU=
+
+Name: res/fT.webp
+SHA-256-Digest: uDYWUOl/W7udUOq3UnWhipV1vEwyJNQJFqsfADDdXgA=
+
+Name: res/g4.webp
+SHA-256-Digest: wZl7ugM5j1pAEsIREmzIyszNy9f2LEM6vLAvtH1NnCg=
+
+Name: res/gV.webp
+SHA-256-Digest: tQRMeHifVq2XUohMQ5mZnYMLwC/E4rWhdNQP2wS2YFw=
+
+Name: res/gi.webp
+SHA-256-Digest: B/I5UMscebpTVqs+Dn/Fko4HyysSEs9t4c16Qf+SQqI=
+
+Name: res/gl.ttf
+SHA-256-Digest: 8ogUyfhKm5eyyjlf5jltOdDaFbW41iEfzmCyaknMouY=
+
+Name: res/gq.webp
+SHA-256-Digest: de29IJH420yiwJ2j+GWrBL7/tRtHf7UOa4STEsO1tJ4=
+
+Name: res/hF.webp
+SHA-256-Digest: SvLW9qc7BgmbqaHGzmqeQE9lN9QH+AqGREdcgcx/akc=
+
+Name: res/hP.webp
+SHA-256-Digest: pi+ErxWEBHW5NwDQcUbFZSdkLuN9MyB3ADPuFf28EMM=
+
+Name: res/hr.webp
+SHA-256-Digest: HymL64p6eIF8zI/upnkmz6LoMGkGarZHJqDyDt8h/1g=
+
+Name: res/i3.webp
+SHA-256-Digest: nAThOoukZfePltsxvlnrlfwsI5O2Agq4X2QlXc198nw=
+
+Name: res/i5.webp
+SHA-256-Digest: AsLv/FVDRvEgYZpfTd9VgtLx6We8FRAvQIGIn2QLGwI=
+
+Name: res/iD.webp
+SHA-256-Digest: VO1xFjn+yfOiGCfJEu5rk9S2IPQnCrgabN6uy+Ml0sc=
+
+Name: res/ic.webp
+SHA-256-Digest: zHwUUzuWxi4PVubK+CW2kicprtrFwno8V8fmo87rSh0=
+
+Name: res/ie.webp
+SHA-256-Digest: zET+Nyjp5kXT91IY0ZxAmK95Hv1QqJPVEyMJ3g1GFvg=
+
+Name: res/j-.webp
+SHA-256-Digest: 7dk/OtTVGSrVs+s4gUcSGcK+YnSuBZwpheizWeDxQrw=
+
+Name: res/j7.xml
+SHA-256-Digest: DeCnjvYHU4T9tzwIl9SEq8er3D3lTHBO2vSfkwtQ1jE=
+
+Name: res/jQ.webp
+SHA-256-Digest: EzdC7R2sFfo12Gia77DBt6hviviStwD0PGhVqa+IjUo=
+
+Name: res/jq.webp
+SHA-256-Digest: BPlnooQSqrMWZx7nXcMqK3zuot4omopktAN3OoFpff0=
+
+Name: res/ka.webp
+SHA-256-Digest: W+QNaXIKUXxewDKXDX+hEKdFcn79IhJG5t6q3PN1KZE=
+
+Name: res/kc.webp
+SHA-256-Digest: 6RS8/f5+ctHtlm+pYKvmIhlWy1SYfRb8hqtcU3yMhaQ=
+
+Name: res/l4.webp
+SHA-256-Digest: HKWgRGjNHLmKqEKfrocu8VyPi6MEx5tZt+/WPTWHtcE=
+
+Name: res/lB.webp
+SHA-256-Digest: TmsGB9AKrDURR0BD3OojPctjMi8YE6lq9KYRDl1WV24=
+
+Name: res/lN.webp
+SHA-256-Digest: 9vLq6X+oJCLqXmvv2GVn84JuVl59CLH39uDrX6etfKQ=
+
+Name: res/m2.webp
+SHA-256-Digest: jDzLBXioBXfTyCcO2iXQkK64+yfNKTM9foyBw3cU+hk=
+
+Name: res/mW.webp
+SHA-256-Digest: 1IqbsqOih6vuw/tdpS4bK15Hx8Fwyu1L97uELF2td54=
+
+Name: res/nn.webp
+SHA-256-Digest: Ypwc2t8rsxEVdAL4afQ7RBoJUUsOlsHRunKoQEor6x4=
+
+Name: res/p1.webp
+SHA-256-Digest: 4jHxFl3a7vsBPsLxg0dWv76uP2dUq5/zwQl7lOvtslw=
+
+Name: res/p5.webp
+SHA-256-Digest: uwpAAUiP6bF79lXwSQ28jW1RrcJa8Om1uedPID1fUZg=
+
+Name: res/pb.ttf
+SHA-256-Digest: PxAgtYtPUSk9oWXB07ksUVGNgAhNvmbN4FotTv0BF9A=
+
+Name: res/q6.webp
+SHA-256-Digest: Yyb28EYT7qM96huaCWsI2vBa05P6UOohDV3GqdnJbD0=
+
+Name: res/qW.webp
+SHA-256-Digest: R6NeIITXWm+f5nYD4yb0WanePjFTiiz394kkcFcHQXY=
+
+Name: res/qc.webp
+SHA-256-Digest: sTM3cNjvxQtm9v99VTou9aD+LqaOJuL7v3y61/MO+Pw=
+
+Name: res/qs.webp
+SHA-256-Digest: 15JTaQthmN/xSlJR+nTFZQBJ9QRHVHCyK+9lap9EpwI=
+
+Name: res/r_.webp
+SHA-256-Digest: CMhyOUaPMr+H0AEGXt1N8gOb7FyAh3t7UkErXjHdlz4=
+
+Name: res/s2.webp
+SHA-256-Digest: ia8Z+tv060dSPxjPeMNeIOyWa4VE1/5J5I3Vm/Sd4J8=
+
+Name: res/sK.webp
+SHA-256-Digest: j0Yh/7snDF+sGCVAgBWczedwCuAHIF1ccZF4bKI9BJM=
+
+Name: res/sP.webp
+SHA-256-Digest: ipwx6KHkgwCndotvJfNWM7I1bjFWLW3bN1znW4iBU8g=
+
+Name: res/sT.webp
+SHA-256-Digest: a0PFdBjG6EzD1lRmlG1DMWMm3NmaTasZ8qIF7ot/bEg=
+
+Name: res/sa.webp
+SHA-256-Digest: x3UejSnBi+I76OGygIjSxoOOPHt4h+jMz2c8mMdi8Hw=
+
+Name: res/sv.webp
+SHA-256-Digest: iieXJkBUSmf9Tp2Fh6cH6l+4SN/15Kh7oCXyJKnGegU=
+
+Name: res/t7.webp
+SHA-256-Digest: /cQKSCifrTMpLmgokKXzwSBTCwQTdXjID7gwhHkHJoE=
+
+Name: res/tt.webp
+SHA-256-Digest: OTKNgzKOPtrG3OFGdhjxxvAj5IsLd/qh4GnxuSLGFEM=
+
+Name: res/u-.webp
+SHA-256-Digest: OtHj8t2ffqvNV3dRa0Fp8DaLlb8NkEFj/UhfoIVrF+A=
+
+Name: res/uU.webp
+SHA-256-Digest: onNRruKd+g6QEhg1rzYldqUi9m2qPCVoIenPuoSZOuI=
+
+Name: res/ua.webp
+SHA-256-Digest: /f0Gtn9wP1SdmvCHEYTNxXq8dTXOVt6YrOtx9VOsfwI=
+
+Name: res/vA.webp
+SHA-256-Digest: 4AxucJr18iTZU54eXQB33zz8oqikx+fSNEd97HSt1BM=
+
+Name: res/vP.webp
+SHA-256-Digest: rfAA32VMN4oGSutJabBaEq/ZGTA3pYiYHEfhNsdwcn4=
+
+Name: res/vs.webp
+SHA-256-Digest: W1SerRu8drqaYp7sph4u0yyZceTE5RTGSRbHBG8XPqE=
+
+Name: res/wo.webp
+SHA-256-Digest: +sSWh4d/7HnE3uwdD8WcMJEX0JN/jZL1k70zms+qVE0=
+
+Name: res/x6.webp
+SHA-256-Digest: gxF2iF1tmBEHQtzHedUQE84CWAcetzZyfOLCoqOLusY=
+
+Name: res/xn.webp
+SHA-256-Digest: QjrDCoeJL4I3AVl/xk4tNE8xo7D+D33u200Knlsbe7Y=
+
+Name: res/xv.webp
+SHA-256-Digest: FT2QuZqClRDbWSK/07qZpN/qCttkFToNQhrtLtds4rc=
+
+Name: res/yP.webp
+SHA-256-Digest: 0ETfhSHYwAlIn+EB6vyLuZEJEYx27CIk3iiRk0E5wJ8=
+
+Name: res/ye.webp
+SHA-256-Digest: sfk4dIHrAR/NNVtgE+QGTs1Sbrsqg0uRf86bhG21wcU=
+
+Name: res/yg.xml
+SHA-256-Digest: m9CdNURQ0CftFV6eJpV8Fj/BEjbWTwaeUSPMpFYnlYI=
+
+Name: res/z4.webp
+SHA-256-Digest: NsxegnxZqwE0qTsfu5pt/TsD6CM7FBICdjKgV7Au/QY=
+
+Name: res/zC.webp
+SHA-256-Digest: tqqZgElN115IXIXmXozqeorMf5OV9wNtaK/KudTXl80=
+
+Name: res/zX.webp
+SHA-256-Digest: 0cMaXN16dC155r/spo2hnCXFwn1ecYotRzXhD7t6tyA=
+
+Name: res/zf.webp
+SHA-256-Digest: OOX3J1X6zx5n33wXETpEchT+03UNvXn8Wi+g+425x4g=
+
+Name: res/zk.webp
+SHA-256-Digest: IsdBcMLB75nT4aLI86LO0cX1JxtGgX6nfpK19zWhNGE=
+
+Name: res/zn.webp
+SHA-256-Digest: KLQbMl3oeqnJIQ3XimbHzfC8vgQ3zrXCyLfvLEKZRq0=
+
+Name: resources.arsc
+SHA-256-Digest: 6yghQIocOUZYgtguwFVTUYUISHaP1Tv4LBTPXaWf+rk=
+

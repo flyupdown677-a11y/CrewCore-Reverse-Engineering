@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CrewCore.GameHost" parent="@style/Theme.CrewCore">
+        <item name="android:colorBackground">#120e2e</item>
+        <item name="android:windowBackground">#120e2e</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">1</item>
+    </style>
+</resources>

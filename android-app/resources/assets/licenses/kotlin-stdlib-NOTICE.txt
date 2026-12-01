@@ -1,0 +1,17 @@
+Kotlin Standard Library
+https://github.com/JetBrains/kotlin
+Version: 2.0.21 (org.jetbrains.kotlin.android, applied by the Kotlin Gradle plugin)
+
+Copyright 2010-2024 JetBrains s.r.o. and Kotlin Programming Language contributors.
+
+Licensed under the Apache License, Version 2.0. The complete license is distributed in
+licenses/Kotlin-stdlib-Apache-2.0.txt.
+
+CrewCore uses the Kotlin standard library without modification. It is the only library merged into
+the application's own DEX; every other third-party component ships as a separate file in the payload
+or as a native library.
+
+Why this file exists. licenses/Kotlin-stdlib-Apache-2.0.txt is the canonical Apache-2.0 licence body
+and nothing else - it is byte-identical to the copy shipped for Dobby, and it names neither Kotlin
+nor JetBrains. Apache-2.0 section 4(c) asks a distributor to retain attribution, and a licence body
+alone does not attribute anything. This notice supplies the attribution the licence text cannot.

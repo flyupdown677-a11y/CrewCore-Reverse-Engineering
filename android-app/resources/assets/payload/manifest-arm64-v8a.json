@@ -1,0 +1,2482 @@
+{
+    "schemaVersion":  1,
+    "abi":  "arm64-v8a",
+    "rid":  "android-arm64",
+    "dotnetVersion":  "10.0.11",
+    "layout":  "runtime-pack-extract-plus-framework",
+    "generatedBy":  "tools/payload/build-payload.ps1",
+    "files":  [
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.Physics2DModule.dll",
+                      "sha256":  "0486afa2a37d818bdb9dda69c493d885e257c73cd3a40da628b750362fd95b48",
+                      "sizeBytes":  291840,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.PhysicsModule.dll",
+                      "sha256":  "c5bd22d7923a7571663317c4919b30015a29447a59b39ac6d432cdec4b6ee652",
+                      "sizeBytes":  267776,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.ProfilerModule.dll",
+                      "sha256":  "13e0af12621764a806d47c937d08c30e9fb44df4d51b6b69c3f34d8fd0b3f8e9",
+                      "sizeBytes":  2048,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.LocalizationModule.dll",
+                      "sha256":  "0e7ddfddab03e08da551dcd1e3ee0537dee025711d289cbc7455d63d6f2d9ed2",
+                      "sizeBytes":  4608,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.ParticleSystemModule.dll",
+                      "sha256":  "a0118dcdad1362f05f6c3e7f5e33c0e0c16aa0181a7faa212c287fc5b328fe56",
+                      "sizeBytes":  144896,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.PerformanceReportingModule.dll",
+                      "sha256":  "f39ab064bd38e8add9f5464484e3cbacff49b389cf5c3e483fa44312499c0b75",
+                      "sizeBytes":  3072,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.Purchasing.AppleStub.dll",
+                      "sha256":  "9fabb7d5d866bb9914ebaebc9040a37db71bd206755b1dbd168bdaf5f6c2f2e7",
+                      "sizeBytes":  5120,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.Purchasing.dll",
+                      "sha256":  "033218dd96efec5590f68cad3d4446345370ca1eb0a152d49c275f2f1894f4f0",
+                      "sizeBytes":  129536,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.Purchasing.Security.dll",
+                      "sha256":  "1eb9a4f5d8098f743ab0bec176b277a7b312e6af8952c4cd7f879c6f3e75816f",
+                      "sizeBytes":  56320,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.PropertiesModule.dll",
+                      "sha256":  "8f9c15c884d0db32c9fe2530c54cb778d8e7f7ed4a1e921d23e7df091b432b26",
+                      "sizeBytes":  112640,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.Purchasing.AppleCore.dll",
+                      "sha256":  "c5e827793ac5edeab2232f7bcce48d5ee3ce6cae2e4014cf1ec2044e8c191636",
+                      "sizeBytes":  4096,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.Purchasing.AppleMacosStub.dll",
+                      "sha256":  "5cf618506d1f25b26c66d490ab957bf31ee7ddfe293785bfed6ff51ee2e154a4",
+                      "sizeBytes":  5120,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.JSONSerializeModule.dll",
+                      "sha256":  "b149252697860935f03a6b2a11b4d82c48e05b33a3f2e4f968434d4ef39966e1",
+                      "sizeBytes":  5632,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.DSPGraphModule.dll",
+                      "sha256":  "d4d662933c9fd1a2ce8dda37ed4579964432d670f8af255560635ba1e1d6ec5b",
+                      "sizeBytes":  28672,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.GameCenterModule.dll",
+                      "sha256":  "b2cb1c987c7736acda88a7dde74859fcc8e981f25230bc23099accb5d4033851",
+                      "sizeBytes":  43520,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.GIModule.dll",
+                      "sha256":  "82402ee2c1aec9430adefac11fca90a1bd073adc2bb1c72c807d0c4b6d13c144",
+                      "sizeBytes":  2048,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.CrashReportingModule.dll",
+                      "sha256":  "c885133b3b22ab9e2434f62986c9157d858baa775c536e5dc9200f340e36dd98",
+                      "sizeBytes":  5120,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.DirectorModule.dll",
+                      "sha256":  "563b9876df072d628ba8ffb5b2fbfc5511d37bb72874e06ee531c891a1cc6ada",
+                      "sizeBytes":  15360,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.dll",
+                      "sha256":  "3a836cad7c78b753da48ea86542894e987b3b6224687bad9655206f4951c181e",
+                      "sizeBytes":  2560,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.IMGUIModule.dll",
+                      "sha256":  "d6a3b42fd9a0da48da236cc470cd8bc336bc9bbb57c80c676273b605ba7150fe",
+                      "sizeBytes":  319488,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.InputLegacyModule.dll",
+                      "sha256":  "67851a09a0025068c3aebdec65ae19f0116bc15875ef3aa473830c842ea4cddb",
+                      "sizeBytes":  50176,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.InputModule.dll",
+                      "sha256":  "f758e889fbab671041bb5ccece297805f5b9c812110369fbe25abc112f777c72",
+                      "sizeBytes":  7168,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.GridModule.dll",
+                      "sha256":  "84cdf1643f2409f99689daaa7fb781a33c89d9804dce99034106dd05c8de9b16",
+                      "sizeBytes":  14848,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.HotReloadModule.dll",
+                      "sha256":  "49b31ec3eed5afd57834af85b146e5dfabe2156f9ddf77b129d9d9daa924eeeb",
+                      "sizeBytes":  2048,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.ImageConversionModule.dll",
+                      "sha256":  "c40af474a44a8316271c7903865fc8897777e5cc27ff4e0baf74095c0f3d6c48",
+                      "sizeBytes":  10240,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.Purchasing.SecurityCore.dll",
+                      "sha256":  "8052f9683d6daa50c83720f6c78b9194d011f29095685b0cce11d68685c69040",
+                      "sizeBytes":  16384,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.TilemapModule.dll",
+                      "sha256":  "762e27280978b5dd550dd5ac1cf73b8bb60813738575ccc3ff7d9de90acfa720",
+                      "sizeBytes":  77312,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.TLSModule.dll",
+                      "sha256":  "6ec4f280bf7b7f0f330cd363ad873bd111990e2b2a18074a96e428a1f5b85147",
+                      "sizeBytes":  2048,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UI.dll",
+                      "sha256":  "66ea1723d0d6430da73efa53fc2065fb2c8d66e52f50e4ff9c970f7d332d2a64",
+                      "sizeBytes":  637440,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.TextCoreFontEngineModule.dll",
+                      "sha256":  "09117c4c5834b4312967b8c1ba5c66c4854de89d28de6fe56ee7ff7985d2c17c",
+                      "sizeBytes":  103936,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.TextCoreTextEngineModule.dll",
+                      "sha256":  "2f084facdbaf28715f2f40f89d6f7d2fd313dfbce6b015e376f10d65fa7ccb96",
+                      "sizeBytes":  338432,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.TextRenderingModule.dll",
+                      "sha256":  "6043de21d44b16136e86bc59add36c58aadc681f22c1994d27fca579511c8181",
+                      "sizeBytes":  50176,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UnityAnalyticsCommonModule.dll",
+                      "sha256":  "aba4bd8090512f36a666eeb4cb76d18dbf27bd5b965fc2494775934b27059534",
+                      "sizeBytes":  3072,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UnityAnalyticsModule.dll",
+                      "sha256":  "35905dd709775a73e1bba64d02158a6849329669767a7f2e5f558b9712369bd2",
+                      "sizeBytes":  55808,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UnityConnectModule.dll",
+                      "sha256":  "461856704f818ef4fe3c93a0e0d4b6968b5b386c190b9c9c77cc1af8b7cfa3f4",
+                      "sizeBytes":  8704,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UIElementsModule.dll",
+                      "sha256":  "263449c1ddb8dec7c99abbb7bc06e4b45a1eec7603353c3e89018c1365af1b80",
+                      "sizeBytes":  3028992,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UIModule.dll",
+                      "sha256":  "1876b6ccd1780306e2d7649b242a393410bd624f13b723f9fd75d42d45abfe17",
+                      "sizeBytes":  49152,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UmbraModule.dll",
+                      "sha256":  "ebb67ebd3ee85351e335c7e25751b678bb0db99007ff274badbd088c3d504493",
+                      "sizeBytes":  2048,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.TerrainPhysicsModule.dll",
+                      "sha256":  "903b326e3e086158c6ef219f07c4f2c5138784a681650a1cea2ae466a60f740c",
+                      "sizeBytes":  3584,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+                      "sha256":  "d8714c8867955b9d64c1de0910e71ce9f64ccbb9ed1bbd1b27dcfd5da593f0c0",
+                      "sizeBytes":  2048,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.ScreenCaptureModule.dll",
+                      "sha256":  "98d20d166a67275eb8ba2b25792db3c70158c70b5cb00b20b2690727d3d25bf6",
+                      "sizeBytes":  4608,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.SharedInternalsModule.dll",
+                      "sha256":  "9845e7c62cc24a6bbda95455d521b84991040f7f4460ab8619ab85cf45cb1cea",
+                      "sizeBytes":  33280,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.Purchasing.Stores.dll",
+                      "sha256":  "70a17b9dff98a7d4a150dbab290fca04beb5c837b3aeab9f14c5496f439e9798",
+                      "sizeBytes":  414208,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.Purchasing.WinRTCore.dll",
+                      "sha256":  "62573f6eaa6adfc8f96ddf9e86d2dfea5d38f6bd6cd26d443c57a9b218186a25",
+                      "sizeBytes":  10240,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.Purchasing.WinRTStub.dll",
+                      "sha256":  "cd99755fb0af02dfe42b7d3817fca9d941c00a4f1b1e507f6c973067dd3f7cd7",
+                      "sizeBytes":  3072,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.SubstanceModule.dll",
+                      "sha256":  "bd92973314e64276117cdfa8c99cc8e6ef3c3c4df35c36b06b000f109c66b213",
+                      "sizeBytes":  6144,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.SubsystemsModule.dll",
+                      "sha256":  "6855bcf0bc731b7ca86195b76eccc0e456c3a2100641c21d83661215c00fc4fd",
+                      "sizeBytes":  11264,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.TerrainModule.dll",
+                      "sha256":  "8262bbd728d1de78229bb903fd21414f88efc1eff62bb16ea88d10f433897ade",
+                      "sizeBytes":  104960,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.SpriteMaskModule.dll",
+                      "sha256":  "9b3c502640d324c37b45e4f70f0b9c49766574e9cf60618babe95abff4478040",
+                      "sizeBytes":  8192,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.SpriteShapeModule.dll",
+                      "sha256":  "5c4505c3a67c001ef3a376765355ce079efed2b88da4ebe72133fc677b9980d4",
+                      "sizeBytes":  8704,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.StreamingModule.dll",
+                      "sha256":  "fb50851b4731c7b6d0c20307a5627cbc3a085dc44bcd2ec98c84f20e94cb7f8e",
+                      "sizeBytes":  4096,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.CoreModule.dll",
+                      "sha256":  "75562e2947bd3ed934b7cc2f6c7f9a513c0d1903f20909e3035dba00a6e11a0a",
+                      "sizeBytes":  2690048,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.System.Collections.Immutable.dll",
+                      "sha256":  "e72d7ea1aa9706e6ccce38cec1663d6b4c3d402bc11f745ba11c3f604bec5b05",
+                      "sizeBytes":  130560,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.System.Memory.dll",
+                      "sha256":  "ac2cefaea43c11d9ffe9fe4647f3befa00d81245382e716070596898cd0a55c7",
+                      "sizeBytes":  159232,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.System.Numerics.Vectors.dll",
+                      "sha256":  "8287254dfb7c176fa1eb2e16b42b77aade9d7f1908afe1cec8597d9d6a06bb81",
+                      "sizeBytes":  27136,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.dll",
+                      "sha256":  "72ace2742223a592b94c6449bcf0d4969a142f61438842ee4c3a44c676c2861c",
+                      "sizeBytes":  1863168,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.Microsoft.Bcl.AsyncInterfaces.dll",
+                      "sha256":  "d7b18c85659411cedd915f09bd2e20733d942f73021ab0552acf7d4250a11f03",
+                      "sizeBytes":  22528,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.System.Buffers.dll",
+                      "sha256":  "3401136fdc20af60c91deb0244dc74f0d92f3705f73bfb0e809d59ffef13c863",
+                      "sizeBytes":  13824,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.System.Text.Json.dll",
+                      "sha256":  "deb53d7b17c83e96240f7461d0870e94aae4787e513e3dbc8c912c30e1be26ab",
+                      "sizeBytes":  995840,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.System.Threading.Tasks.Extensions.dll",
+                      "sha256":  "8959763042d3f236e3afafe1fe2e07b3f7331b602b46624be91892fd93f22620",
+                      "sizeBytes":  32768,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.Unity.Android.dll",
+                      "sha256":  "fa10b647d9b8db5deb5cafc447ef7acb597e580ce3f7882c4c2347fae7cb872d",
+                      "sizeBytes":  45056,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.System.Reflection.Metadata.dll",
+                      "sha256":  "043c1650be5a7d48e79301b27fdced479e89dc3c19ba1804317b83244fc0b569",
+                      "sizeBytes":  287232,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.System.Runtime.CompilerServices.Unsafe.dll",
+                      "sha256":  "aa5182a457f6af802f918e6e62b1f6cf856d33e00946ff9eae3da02010999f8a",
+                      "sizeBytes":  11776,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.System.Text.Encodings.Web.dll",
+                      "sha256":  "1a832dbecb9826a83f77391822c5ac0818c451fb17e58d7c811243366a4a7d6a",
+                      "sizeBytes":  54272,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Rewired_Core.dll",
+                      "sha256":  "2f0605102e30eaec8d0229eccb10fa6bb2da183c0898b77925a34f2a285c0f04",
+                      "sizeBytes":  4984320,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2CppSystem.Numerics.dll",
+                      "sha256":  "85a5f9b37a68938e29bfb0e9858d5787c64c6c78c8db3ad766143b9df7f8a6d1",
+                      "sizeBytes":  57344,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2CppSystem.Runtime.Serialization.dll",
+                      "sha256":  "b8e9d469eff16ca07f7df2c431943524ebbc6b8653c701371e776d21b48a9843",
+                      "sizeBytes":  6656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2CppSystem.Xml.dll",
+                      "sha256":  "3367ed1265ba91067d59b8981f991718f6cc347f6bca846da848e42d252d8dc1",
+                      "sizeBytes":  2524160,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2CppSystem.dll",
+                      "sha256":  "ed92d76cd08c65a8db225dcae6421747df9d96266406ac06c2631a5cfb9f4bea",
+                      "sizeBytes":  5553664,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2CppSystem.Drawing.dll",
+                      "sha256":  "8ffaca1750beba89c04f53a58aacf671696ad40e8d0c750717f59964f2f7e221",
+                      "sizeBytes":  23552,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2CppSystem.Net.Http.dll",
+                      "sha256":  "dc34235a9746761a0aab4a5de3483f7ae13f893b15809d625c4f1743073c854d",
+                      "sizeBytes":  200704,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Purchasing.Common.dll",
+                      "sha256":  "61cfda7dc0384258612605f25898d80c73bf2b2f7915cdf288cf3cba6c6698c9",
+                      "sizeBytes":  14336,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/QRCoder.dll",
+                      "sha256":  "2881bc9ae61b086ef23f7bbf29b291f194a0b18371d9d9cb8d674a64c4212392",
+                      "sizeBytes":  77312,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Rewired_Android.dll",
+                      "sha256":  "87699509abf821e0afe411dd9098c591c5daa3d0f0881aaa390274e78dc71049",
+                      "sizeBytes":  26624,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2CppSystem.Xml.Linq.dll",
+                      "sha256":  "985094474aa89d60d45b2dc0d403399313c2bc0ea9a4d2f0142eb7bd82012d4b",
+                      "sizeBytes":  75264,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/io.sentry.unity.runtime.dll",
+                      "sha256":  "e58f49f10f8eddc07e90d8ee20403d87b47ffdd6f2c4da8ce188779ecc528a91",
+                      "sizeBytes":  12800,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Newtonsoft.Json.dll",
+                      "sha256":  "a41981f7b348a4a470c55b4b798d45a6333d3e929ccb76a5744c6f3a1969ad45",
+                      "sizeBytes":  880640,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.Unity.dll",
+                      "sha256":  "46db11df55baa0dc54ae4169c7a61b5bec32a6d9e36c6b9f7b3db7a051eeeb18",
+                      "sizeBytes":  370688,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.AccessibilityModule.dll",
+                      "sha256":  "9e0b9eb5626dc26c89558a7cfa9984c51aedfb571efa88b06db215df8c3cace3",
+                      "sizeBytes":  3072,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.AIModule.dll",
+                      "sha256":  "3b6560575c380cf311dbb19e2c51a7b8d76d9e5eb5e93bee55ffbad5befd300e",
+                      "sizeBytes":  86528,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.AndroidJNIModule.dll",
+                      "sha256":  "b760753c52604fc3f48e21cb84d23c9fc7fd4a81a6f017cb83fabf26a662201e",
+                      "sizeBytes":  173568,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.Services.Core.Telemetry.dll",
+                      "sha256":  "687c5e274d861cbabb5d6e57f6591305fe969c0893b00373635448758322bbb0",
+                      "sizeBytes":  6144,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.Services.Core.Threading.dll",
+                      "sha256":  "a898f0f8ae8d1c458df4341247acdd22d7a132a75945e04addefb91c42342806",
+                      "sizeBytes":  3072,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.TextMeshPro.dll",
+                      "sha256":  "99f742fc175d27fe03f1a1fd8c7cd8691660e1021e52f10eb5bcb0e738884e9e",
+                      "sizeBytes":  731136,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.AudioModule.dll",
+                      "sha256":  "eb8b67cae1067e8697bad81daa887ff16d9f327141390839b16eff0e3db044f5",
+                      "sizeBytes":  133632,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.ClothModule.dll",
+                      "sha256":  "e304f2e02113dcbb5dcdba956c4795d60e46d23bca65b04d28084bac8e1981c5",
+                      "sizeBytes":  20480,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.ContentLoadModule.dll",
+                      "sha256":  "fb290ed722c7c21692a82a83597e67f04cada9d64799dacae9723e66381eb134",
+                      "sizeBytes":  16384,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.AnimationModule.dll",
+                      "sha256":  "98f96bd57864c3893e3e6ac87e33f89ce8314abe971c0639df42a6e5d97a9105",
+                      "sizeBytes":  347648,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.ARModule.dll",
+                      "sha256":  "aa6eacd5a3ea600dc0927e08812a97c4ae2eaead80b45b9a4568d842975412ed",
+                      "sizeBytes":  3072,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.AssetBundleModule.dll",
+                      "sha256":  "def75e667a66efdcda1153d5c3f53d38540af7e839e573ea5923f77ae8174aa1",
+                      "sizeBytes":  26624,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.Services.Core.Scheduler.dll",
+                      "sha256":  "609512f951176316c659ebde7efaedf05daa9a3499d472127a6c2f69049129c9",
+                      "sizeBytes":  17408,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.MemoryProfiler.dll",
+                      "sha256":  "2423e5a7f2363c842bc18dd5feb3b2b08729fec8b66b3b744c4306d7afdb5195",
+                      "sizeBytes":  8704,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.ProBuilder.dll",
+                      "sha256":  "a730a9ea1e83183ffa1d02f7a8e0aa3475ea658bf6562f370cbe35e7a2dfc495",
+                      "sizeBytes":  125952,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.ResourceManager.dll",
+                      "sha256":  "bbe28f7e6aa636abc52eef5facac0f9460557269746679cb9d1dff4376ad43ac",
+                      "sizeBytes":  296960,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Sentry.Unity.Native.dll",
+                      "sha256":  "17c08b03f3eac71b5a1fd5482cbe87b00393bc8e2d9a9abe0de81a237bd2c78a",
+                      "sizeBytes":  16896,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.Addressables.dll",
+                      "sha256":  "eaa8130c307ff2919b78f1800f67d447c3ac626c9493648334856208af50c25f",
+                      "sizeBytes":  288768,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.LevelPlay.dll",
+                      "sha256":  "1c8fa8ad42ca6841064805c57632c18bf6b1dcd7d83ef61b695c2f1c63c6882d",
+                      "sizeBytes":  264704,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.Services.Core.Environments.Internal.dll",
+                      "sha256":  "ecf354a4b0c49b63b7e5f56f1da16a1c661bdbb9e7a229297f55bad149563b75",
+                      "sizeBytes":  3584,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.Services.Core.Internal.dll",
+                      "sha256":  "f3e861d6cc6055ad4a29a497ac94bd1f3e0ef1e540ab3de811e5565bbd210b60",
+                      "sizeBytes":  83968,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.Services.Core.Registration.dll",
+                      "sha256":  "eb26fc74cc784cec299a0441074358b94264b95658f59b2b98789ed36116c4dc",
+                      "sizeBytes":  23040,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.Services.Core.Configuration.dll",
+                      "sha256":  "ce6e94f63a7e5c1dd6547010bdcdc2f4b9d7aa85a898569480209046d1b3f8c7",
+                      "sizeBytes":  14848,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.Services.Core.Device.dll",
+                      "sha256":  "592fb98a0af451d286a510e40e40006b002cdc997cfd09f23cf0bcf296d0f3fd",
+                      "sizeBytes":  9728,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Unity.Services.Core.dll",
+                      "sha256":  "79a6df811aab462831c91f7f8c51ffb14099d4d6ce3ef77873a098a1dd437ada",
+                      "sizeBytes":  13824,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UnityWebRequestModule.dll",
+                      "sha256":  "35d15a7fbcd56f257c18c1449a22942faaa60a8071f0f7277969ec2eea65f4ba",
+                      "sizeBytes":  47616,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UnityWebRequestTextureModule.dll",
+                      "sha256":  "e60b1bfafe3548b75f5412bf5302ba5263fcf49724c0b935896038b46c9cc8d1",
+                      "sizeBytes":  11264,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UnityWebRequestWWWModule.dll",
+                      "sha256":  "12eaa64ce58e68a40e70cc4fab633dabadb712b6cbf51ddd305e43f579411bdc",
+                      "sizeBytes":  20480,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UnityTestProtocolModule.dll",
+                      "sha256":  "ae04de9c2d043fec46debf285f408bd4510c45b46f8338c36b578518b15a1ac1",
+                      "sizeBytes":  9728,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+                      "sha256":  "5e950efb7ffa645646cca1779ae309669db75de05cdc88804b44642bd43524bb",
+                      "sizeBytes":  12800,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UnityWebRequestAudioModule.dll",
+                      "sha256":  "5c9366cbf957c7aea082628e2256fb433f6fa1e73b42215bbaee544a16221386",
+                      "sizeBytes":  11776,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.VRModule.dll",
+                      "sha256":  "e0b060a3a9e14669eef04177d571568c9233bd15ab3d2d4fc097e7248bdc407d",
+                      "sizeBytes":  16384,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.WindModule.dll",
+                      "sha256":  "d6d1b9fe4ee87b866df29cf3fb4554229d2169ddce521209ced3da896b679eb0",
+                      "sizeBytes":  10240,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.XRModule.dll",
+                      "sha256":  "146fb1a0078e053636bb484af0a82395a1c1ed83d6d891859aab0eb00778de4f",
+                      "sizeBytes":  60416,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.VehiclesModule.dll",
+                      "sha256":  "9ebf4c9ad68b3104a879cccaebb3ec1a9e635d07b851442b3e0ad9ef2ec81655",
+                      "sizeBytes":  13824,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.VFXModule.dll",
+                      "sha256":  "b6b0be1513bc49af5f726616054e14ea57971739735254792a8b2359b0065adb",
+                      "sizeBytes":  48128,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.VideoModule.dll",
+                      "sha256":  "431d8504f21cf0709f3ef3e679b63a2a9e7b5f423290f9f896ed99f7efdc9d0c",
+                      "sizeBytes":  30720,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UnityCurlModule.dll",
+                      "sha256":  "7b6811db8c9b234e09f4aa817761135d1779c9b892040a7a0b30be681e844a7a",
+                      "sizeBytes":  11264,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.TextRenderingModule.dll",
+                      "sha256":  "f0e9fd39f40a997970cc58a21a457da243400dfbad5f0ed44e4061132026a99d",
+                      "sizeBytes":  28672,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.TilemapModule.dll",
+                      "sha256":  "c43e3f8366bc0d644b400467a60d057b41f7bf0bea5ba4392ce02220637d869f",
+                      "sizeBytes":  36352,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.TLSModule.dll",
+                      "sha256":  "feb4ee2aa960593b05b3c17b6b54436b1cbc8649e403e69d78296e7e897f9d1d",
+                      "sizeBytes":  16384,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.TerrainPhysicsModule.dll",
+                      "sha256":  "1e756727eec48dcbdb97fbf304fbcacdbad5da1bad3858bb5345e1311473ef68",
+                      "sizeBytes":  10240,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.TextCoreFontEngineModule.dll",
+                      "sha256":  "b22ad5639a140d7c9f60ec41fe2d71d5879338db63629f4afdd0612c456cb32e",
+                      "sizeBytes":  61952,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.TextCoreTextEngineModule.dll",
+                      "sha256":  "5ad48773332a62d52ca8e2094db5420e96d9e79b6b8f5272ccd33475a377fa8d",
+                      "sizeBytes":  238592,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UnityAnalyticsCommonModule.dll",
+                      "sha256":  "923a46e7d71f780e411d3f5b339112d586f157e3d6851bfdef4cfb8fc514a5f5",
+                      "sizeBytes":  10240,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UnityAnalyticsModule.dll",
+                      "sha256":  "8927bf0b349c0bb8bc88316fc285cc2f7d6ad79e9e89559460a94b997d766ab5",
+                      "sizeBytes":  33792,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UnityConnectModule.dll",
+                      "sha256":  "50523b9ebcfd020255f7d3b04a63b3dae725be00244939533dc62cb841e2d5bd",
+                      "sizeBytes":  11264,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UIElementsModule.dll",
+                      "sha256":  "5fabd3ad50b4974d4d453502c89907ce6b5775baa9413b4cbcfbd4892ab161e4",
+                      "sizeBytes":  1525760,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UIModule.dll",
+                      "sha256":  "561ddbe77c5905c3252b85799d2ab048e6bb5c856836f88995bd9136e51f89d4",
+                      "sizeBytes":  26112,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.UmbraModule.dll",
+                      "sha256":  "0e050c9cdf441e08ede37954a22e6430658ae78d81db015eda10fed780e08675",
+                      "sizeBytes":  9728,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/plugins/BouncyCastle.Cryptography.dll",
+                      "sha256":  "5d5cdba3ebf5fc4564bd47dcdbe747215df905f192b6893a2a2caa9369875b39",
+                      "sizeBytes":  4870808,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/Disarm.dll",
+                      "sha256":  "40e804c35369825884534734725d06831a534759478c8d9f3f908d80779a1a93",
+                      "sizeBytes":  139264,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/Gee.External.Capstone.dll",
+                      "sha256":  "18f9cfbfd10b479143a46b3e417ccfce4a62d4c2770da9ed12d553a0b326302c",
+                      "sizeBytes":  295936,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/Iced.dll",
+                      "sha256":  "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed",
+                      "sizeBytes":  1896448,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/AssetRipper.Primitives.dll",
+                      "sha256":  "681ba26fd356d9263fdf6afeb1b8f8506802a9503ffa80c9d21e0c4a46743a28",
+                      "sizeBytes":  29184,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/Cpp2IL.Core.dll",
+                      "sha256":  "c8d4d0eb55703ae69aba85b09e52a26730fae26f38b477eb76ab50496416f102",
+                      "sizeBytes":  394240,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/CrewCore.V3.InteropGen.dll",
+                      "sha256":  "9cd50999792cc63fe5bf87eb0fa6f3348a8f3a48f17108d1a777b95b49e160ce",
+                      "sizeBytes":  20992,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/Mono.Cecil.Pdb.dll",
+                      "sha256":  "a5249a04ad8fd7dfd47e4d0a620aed0f7eb6051e1ddec102c541ca3e12f6e2a8",
+                      "sizeBytes":  89600,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/StableNameDotNet.dll",
+                      "sha256":  "d793e28b3a8d3ed1757052b8ce5a454cf76cf98e93d1f60fe64def52b5180123",
+                      "sizeBytes":  28160,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/WasmDisassembler.dll",
+                      "sha256":  "a29a416905ab5597ceadd9328892a43839cfe5129d605cd49c117c6d2bfb07f8",
+                      "sizeBytes":  22528,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/Il2CppInterop.Generator.dll",
+                      "sha256":  "57ff05778e502592af2ff5f8890b635a358c1c75da5250a1b3a03b0a81357402",
+                      "sizeBytes":  177152,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/LibCpp2IL.dll",
+                      "sha256":  "2aa63a52e7ddf8afda44dda12d99f80d7f74e433466b49119df47799c99aa081",
+                      "sizeBytes":  312320,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/Mono.Cecil.Mdb.dll",
+                      "sha256":  "61637f9940e5e336571cbf945be0f36d6d6050e06288df0f0232d93b26f0bde7",
+                      "sizeBytes":  39424,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/AssetRipper.CIL.dll",
+                      "sha256":  "1eeff8d76dda5d65e5145ab0d43a3dac672e096e5692c47e0382ebb3c7c817f9",
+                      "sizeBytes":  45568,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/plugins/CrewCore.V3.UgaUga.dll",
+                      "sha256":  "15f026f0a246db3f1120ac6db870b4803d957f91ce444a1d032884fe456f0832",
+                      "sizeBytes":  10240,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/plugins/CrewCore.V3.VividColors.dll",
+                      "sha256":  "e33b55d86425767975dfd6d0255cbb7526e87cf2bf1e6be8677d8f95647e8ac2",
+                      "sizeBytes":  6656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/plugins/ModMenuCrew.dll",
+                      "sha256":  "fbc5126b7e95916f7670c4b70cbd9064c57a5a8389941b268f5105ebf62054c3",
+                      "sizeBytes":  3526656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/plugins/CrewCore.V3.AccountBridge.dll",
+                      "sha256":  "7a3bff5e82312c0b3b19a7d6c0359c25de8b54782039db4f1190c850e239d1ce",
+                      "sizeBytes":  27136,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/plugins/CrewCore.V3.AndroidAdapter.dll",
+                      "sha256":  "a3dd11ceb3f33ea00b3046523d55e488332dadd8397275dd263cea6cf90c2525",
+                      "sizeBytes":  47104,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/plugins/CrewCore.V3.MimiCorePet.dll",
+                      "sha256":  "27db6e6ffa94eb2b0c8f0e165852d634af5309aa19cf4cd79221389a786f5f7d",
+                      "sizeBytes":  1393664,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/AsmResolver.DotNet.dll",
+                      "sha256":  "045bcdf32427f9bd39bee2620c470372583935c8e89b360931e467dd191d46d1",
+                      "sizeBytes":  561664,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/AsmResolver.PE.dll",
+                      "sha256":  "6ba6d56bf5fd3dd18233b56606a7ed1d42b8c93977b5375716771bf13ea36a1e",
+                      "sizeBytes":  397824,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/AsmResolver.PE.File.dll",
+                      "sha256":  "8246433a1a6fb4c012c1814acee8a4ff24f3a4fac593569f6a1e343e68c9d8ee",
+                      "sizeBytes":  40960,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/assembly-hash.txt",
+                      "sha256":  "16fa9c8d944f2a8bb2bce85ed3c80f0ac17647e2a17b1ac1c36e03e6edc28d8e",
+                      "sizeBytes":  33,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/interop-inputs.json",
+                      "sha256":  "452be91328736c6d2f556224361774d45e240c7e9cf48bae69d07940e9bcb846",
+                      "sizeBytes":  309,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "interopgen/AsmResolver.dll",
+                      "sha256":  "64b50030b34654f12805ec4d2848551e431c5f0bcd65cd70d6fe2845f715fb12",
+                      "sizeBytes":  67584,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.TerrainModule.dll",
+                      "sha256":  "e2e6ac62b5d3d2d0783e3ab656fa8bbfb32435d10817632b259a896d83610a32",
+                      "sizeBytes":  90624,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.AnimationModule.dll",
+                      "sha256":  "937e8e5cf6f3c5328b4e46c7d76d7737f90d6f629d6d0508cae4ce41d79e3858",
+                      "sizeBytes":  153600,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.ARModule.dll",
+                      "sha256":  "a0e1a0fad1d99c330e2ee5d308d644418119b66b2c5fb1d8f2640a57649075f9",
+                      "sizeBytes":  10752,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.AssetBundleModule.dll",
+                      "sha256":  "7211e81b8f1949c358f059c472e0b86d4de9670e3ff1d806c6cfa6ffa965703d",
+                      "sizeBytes":  22016,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.AccessibilityModule.dll",
+                      "sha256":  "039b8aaf731177ba2d2630318fbfd483686bae036338c27b43e658600669c308",
+                      "sizeBytes":  12800,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.AIModule.dll",
+                      "sha256":  "b443fd77dc94ff171a8d73254afc2083b773facb767a229a5f5b3f09df029852",
+                      "sizeBytes":  47616,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.AndroidJNIModule.dll",
+                      "sha256":  "2b58b1c09172f7a4571267898bf1de26365e6acade85475ea30ddf29ed6a2093",
+                      "sizeBytes":  88064,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.CoreModule.dll",
+                      "sha256":  "3a8a83deb77327a7c7c73d94f3ac0642dde53116362007268b961621b2283fb5",
+                      "sizeBytes":  1358848,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.CrashReportingModule.dll",
+                      "sha256":  "dd1c06273479ce0c3943ad0daf2521b2a0da0c55ee8b45f71737b3c504a8af1e",
+                      "sizeBytes":  10752,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.DirectorModule.dll",
+                      "sha256":  "95bb876fdbfffe246046cc03da49d1a920981168f42c7cc2b8d1989b60708dc6",
+                      "sizeBytes":  14336,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.AudioModule.dll",
+                      "sha256":  "5043277c3f838e2048bdaea5c8f1c92fcc804c58a4fbf55ff1e0ae47a0e3e886",
+                      "sizeBytes":  60416,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.ClothModule.dll",
+                      "sha256":  "7a74a122d3cb52d97455be16f184084ee4a5431aa00364bc18bf1e59b8c56beb",
+                      "sizeBytes":  15360,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.ContentLoadModule.dll",
+                      "sha256":  "a1376aff760a112aed7f4fa8034fffd062012b77cabcee0ac9d3a61e701f0816",
+                      "sizeBytes":  16896,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.XRModule.dll",
+                      "sha256":  "3bb51be06cb22b8af1224bb4aa60c97b7ca4dd9f32bd16700f0459847b1530a5",
+                      "sizeBytes":  62464,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UnityWebRequestAudioModule.dll",
+                      "sha256":  "cb9b3bfe68c31d68360da2845b4c60c0b396cf8e097096ebfa38475a54fbb183",
+                      "sizeBytes":  5632,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UnityWebRequestModule.dll",
+                      "sha256":  "f3b150a265885095ca229db64f76ca7f2f4996881d96cffd80e502e439336928",
+                      "sizeBytes":  62976,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UnityWebRequestTextureModule.dll",
+                      "sha256":  "d3aa5d0883b125791615bfd1e6508a4abe24b9b006e6b9a70b2d5c4cbc4c4c85",
+                      "sizeBytes":  6656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UnityCurlModule.dll",
+                      "sha256":  "b81a85b868c90916dd6962a27e62d65e5998d9a6e572e71963f70fc7ada0ce64",
+                      "sizeBytes":  7680,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UnityTestProtocolModule.dll",
+                      "sha256":  "83beab6837e6894def00f1d03fa29199f7c274e03db9dff409b0b15e1f712e0b",
+                      "sizeBytes":  2048,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+                      "sha256":  "f4299da21b53befb71762386be24b7a08055df7ccd40d50426d114514b8e6e47",
+                      "sizeBytes":  8704,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.VideoModule.dll",
+                      "sha256":  "137de8c49d90be899dd3f2a0a9a9f549e9bb71f42a43bf350bf03763e51e9c16",
+                      "sizeBytes":  56320,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.VRModule.dll",
+                      "sha256":  "799aa1966d47bec5259c8a594961efcfa4abb2e806bf1f249d5c5babf1b92484",
+                      "sizeBytes":  15360,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.WindModule.dll",
+                      "sha256":  "62a2fa2f2337cbe8ce43d7a91f54d224b8f1d3b22c47c2bea73c546a124c2eed",
+                      "sizeBytes":  5632,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.UnityWebRequestWWWModule.dll",
+                      "sha256":  "d6bb9cfd6a0af1f8e42954bb95370ea13b8518b812e919bb2b0e36a1583bea0b",
+                      "sizeBytes":  6656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.VehiclesModule.dll",
+                      "sha256":  "fbbe74fdaf67f85c0851d9427aee4e5c8cc303d8f63af7b2f322281c293f10cc",
+                      "sizeBytes":  13824,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/UnityEngine.VFXModule.dll",
+                      "sha256":  "f35a7603410c0698761e1fe6c89f301aa9149f386011e4c0bd39e15700099334",
+                      "sizeBytes":  69632,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.dll",
+                      "sha256":  "e723e8ebc3195144a7834f276d7f1bec9731dd10d2801ef08272b517afda38a0",
+                      "sizeBytes":  113152,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.PropertiesModule.dll",
+                      "sha256":  "6f523583508aa5533a46d1077dbcf91290181d76391f3c53fb87b083ec78e957",
+                      "sizeBytes":  143872,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+                      "sha256":  "42c258b31d1dd60230d936cbfa984e3d250a6e7eccefc7e34792cb248bb89d49",
+                      "sizeBytes":  9728,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.ScreenCaptureModule.dll",
+                      "sha256":  "3e4332835f5c5091b4b1f529ba2e10acc33517da516176d672e6a7405dfa276e",
+                      "sizeBytes":  10752,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.Physics2DModule.dll",
+                      "sha256":  "3c30c79d6b221d7bd6b9c06cf0032c56d838c186be33fee852f8d849e53279a2",
+                      "sizeBytes":  131072,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.PhysicsModule.dll",
+                      "sha256":  "87e5cc754695c55bc4c12ad31760e1f923c6215c3135773a2eb9750d53893aee",
+                      "sizeBytes":  128000,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.ProfilerModule.dll",
+                      "sha256":  "cfea22147203b6ebca084d1ebe038690cdd5974c3775ec805b34bca85509d63e",
+                      "sizeBytes":  9728,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.StreamingModule.dll",
+                      "sha256":  "e1ec863f9bb2792642c99c8683a2c146f6bf0ae0cc885dd46f8220d426346540",
+                      "sizeBytes":  10240,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.SubstanceModule.dll",
+                      "sha256":  "1a59f51d593a68625a3bbcd5457fc78e6426edae0f461a5d2d1a6bd64c7bf4d6",
+                      "sizeBytes":  14336,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.SubsystemsModule.dll",
+                      "sha256":  "c7503ff184ffe2530ef4a3a384a649f0170f7ecbd5f1d3381fc759a4a2cda27d",
+                      "sizeBytes":  24576,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.SharedInternalsModule.dll",
+                      "sha256":  "db367a33d90c48fe8d12e8c1ec9383a1d03f0d9faf1465a29645c33d04b5385b",
+                      "sizeBytes":  22528,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.SpriteMaskModule.dll",
+                      "sha256":  "21f064b4c597bf9ed030a7e63df310fd522e8b475cfc08304dad8880dec0e135",
+                      "sizeBytes":  11264,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.SpriteShapeModule.dll",
+                      "sha256":  "9b54a5d656e7d53824908b0bd8140d68fb4f403f1d3cf0f00f253b5114902069",
+                      "sizeBytes":  15360,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.PerformanceReportingModule.dll",
+                      "sha256":  "c69c669de0bbceaf9e934d89f869939df7a517af5d305a193807fd6dff533438",
+                      "sizeBytes":  10240,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.GridModule.dll",
+                      "sha256":  "32869a6486b1f841e4d16b549bb8298516466041ab99e7e48b82bc526cf41a0a",
+                      "sizeBytes":  14336,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.HotReloadModule.dll",
+                      "sha256":  "030183c23716879f3836d97600e6ca9df1ccb32b97887808b075cd1265198379",
+                      "sizeBytes":  9728,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.ImageConversionModule.dll",
+                      "sha256":  "ba0a55d022919a1235ce242d6f5d9878d68a0e1b164370ad953d55e18278c417",
+                      "sizeBytes":  13824,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.DSPGraphModule.dll",
+                      "sha256":  "b4800e36f10c82f8722baf226312c75aec6133c076f266de44b5a640e38eea75",
+                      "sizeBytes":  18944,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.GameCenterModule.dll",
+                      "sha256":  "753a060eeff898f43e00a0ba8be674d70a4c8d3229f77c1df1f457bf42e14940",
+                      "sizeBytes":  29184,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.GIModule.dll",
+                      "sha256":  "9b8c275e9659db57db69aefdd6c61f02dd3f6caa36ed602bc2bf78fd734baf8e",
+                      "sizeBytes":  9728,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.JSONSerializeModule.dll",
+                      "sha256":  "75cf25b6ed2e3347b971a66292c29df4c075e08734845bd837034409e870f9fc",
+                      "sizeBytes":  11776,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.LocalizationModule.dll",
+                      "sha256":  "76b8d9cfb8ad06e5aa5f58b6e0c2c99d2d08bdca58796f8d6606c4047a12b0dc",
+                      "sizeBytes":  10752,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.ParticleSystemModule.dll",
+                      "sha256":  "f78072622cd4dff8c7f0f7ba25ec11df3304604efe787443c8340e830e281416",
+                      "sizeBytes":  151040,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.IMGUIModule.dll",
+                      "sha256":  "4736d289edfdb2fde436b93e4837e57032e001efba0165c1291fe549bafeb17d",
+                      "sizeBytes":  180736,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.InputLegacyModule.dll",
+                      "sha256":  "c7ea0de34a087265d92cde44e6314aea3c3587955c407ad0c759c04e49aeb750",
+                      "sizeBytes":  29184,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/unity-libs/UnityEngine.InputModule.dll",
+                      "sha256":  "1277de1d28a9feb8cbbd605a8beb17e41f2ef22508f736c098dbecc4860297e8",
+                      "sizeBytes":  13312,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Text.Encoding.Extensions.dll",
+                      "sha256":  "56f4a8807cebd0b9418b820a0ac969ccd241596ff5529bbbde93642a0aa29f1b",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Threading.Overlapped.dll",
+                      "sha256":  "822a32604a944e794a532a964523d3b2cadddd8dc7078a287958836e4a639ff3",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Threading.Tasks.dll",
+                      "sha256":  "44d21975bcb47887a36d07c822a70d8e3c8570458c17d119700d9805c95d3437",
+                      "sizeBytes":  16680,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.ServiceModel.Web.dll",
+                      "sha256":  "3e717f82b8d43b598429d1ed94554ebf0ef66fa8a41e907b6fce54f1e185b3f8",
+                      "sizeBytes":  16680,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.ServiceProcess.dll",
+                      "sha256":  "ecfda64bf8a7c11e2c5e74668880afe24e9c01cfab14d800f80eb71a4a1691d6",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Text.Encoding.dll",
+                      "sha256":  "f9c18473007ec79aa5e064680f9fed85356d1004ab8abc897a93359be952ff1c",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Threading.Timer.dll",
+                      "sha256":  "1e43bffde3db9baf835d575ac3d3221419d2df5897e8d1b469ee52c9c48b8cd6",
+                      "sizeBytes":  15144,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Transactions.dll",
+                      "sha256":  "5f46a3b64ae2e8d8c4213e1eff6f19a1d135238b6f6cd912cb3619c4e3c8bf0e",
+                      "sizeBytes":  16720,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.ValueTuple.dll",
+                      "sha256":  "13a23ede12a990d756cd8fe905e4dbeff47ffa43736e74a0ae61469755e14612",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Threading.Tasks.Extensions.dll",
+                      "sha256":  "6006573e104ca70cf451eda45f4b4deea8107db290df1c40e74494016d348682",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Threading.Thread.dll",
+                      "sha256":  "9535157b4a1df16cb2dd86c41b16b79308b48274a69fa4eed13d07e6871aad75",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Threading.ThreadPool.dll",
+                      "sha256":  "132be23ac24acca8db6fdc804cd277e895bd0733160dc656e822e67f74fc3e9d",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.SecureString.dll",
+                      "sha256":  "1f6fb82f1f45732585d872b0ece56108fff77afde2b53fb09bd0fc8e92130199",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.Cryptography.Algorithms.dll",
+                      "sha256":  "802d653a544ecb96dcfdb7486b30e8b17ac4f6f30fc915f803bce667e17480ea",
+                      "sizeBytes":  17192,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.Cryptography.Cng.dll",
+                      "sha256":  "e87deba6c3ec48fabd7b0ef3c4d4eaa81161aca324a4ffab74db68a956394e4b",
+                      "sizeBytes":  16168,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.Cryptography.Csp.dll",
+                      "sha256":  "6b175844a9d75cb743af5f68d4e83a67367df143c125770082ac132bb144c480",
+                      "sizeBytes":  16168,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.Serialization.dll",
+                      "sha256":  "e09b74e3ba7d65fe05db39b2a6f20cddb1f2297b1e470f132db82bc85174f663",
+                      "sizeBytes":  17232,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.Serialization.Json.dll",
+                      "sha256":  "27044146494fde4298744f9d63b3b61a60e793f37db7c761a07f2b3b93fe12ed",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.Serialization.Xml.dll",
+                      "sha256":  "fee4648ebb3320a6c191cc440f96045131d132f5290f2828f186689dccd5d1ef",
+                      "sizeBytes":  16680,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.Cryptography.X509Certificates.dll",
+                      "sha256":  "db15cad880d73c0cb740ec0cb378d9bb7aeb903930d190821da5036c8ae4d61f",
+                      "sizeBytes":  16680,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.dll",
+                      "sha256":  "72cc1bf6691073c29be94342f243427285f487b07a968e9c92eb6639d4450533",
+                      "sizeBytes":  18216,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.Principal.dll",
+                      "sha256":  "2222e5f6be61cfefdd1b69e8502bd5435ace71a26d1a77eecef19476a2f51bac",
+                      "sizeBytes":  15144,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.Cryptography.Encoding.dll",
+                      "sha256":  "bf99b7614b67ae236f4dd8e4f6138cb06cd2a34bef5914b2a7a7148b450f74e1",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.Cryptography.OpenSsl.dll",
+                      "sha256":  "ab44702f5e5be19da1a76f097b56d5167de91ff5c8fe4f5516ca29ba307f0a50",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.Cryptography.Primitives.dll",
+                      "sha256":  "cb0bc738eb48ddcdda4008bc05c02b3fb4f9591f3352b7dac6f23fda3314391f",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Web.dll",
+                      "sha256":  "f7a9a0874df06b57dc41152195cfcc6adc25d5a34afad691232c10e52da8e234",
+                      "sizeBytes":  15144,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Collections.NonGeneric.dll",
+                      "sha256":  "e4649b676d82f70e2a250c3155ff55d742a5a032d21ce6f02679a19740c83910",
+                      "sizeBytes":  104232,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Collections.Specialized.dll",
+                      "sha256":  "8416dcaf631446022308650534a2ad9c48ab91fb03dfad18c0286f89f4461df9",
+                      "sizeBytes":  105256,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.ComponentModel.Annotations.dll",
+                      "sha256":  "a2890d500b4591744e45910ec82ab44a1c6a7d47ccc93ca644205abfa46f9988",
+                      "sizeBytes":  215848,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Collections.Concurrent.dll",
+                      "sha256":  "cd7f9cd917ab8cc0db37d3f19572eaf8b7b0ed4f169ee14b306d7b005167c19c",
+                      "sizeBytes":  255824,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Collections.dll",
+                      "sha256":  "93d50a3b97895d4fd2bb8118d727fa5ad845315b6acc9a16e501f30a895d05c2",
+                      "sizeBytes":  329000,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Collections.Immutable.dll",
+                      "sha256":  "88566c8d824307dd3ec1c536957c0165a3f4b70fec25bd73aa8286ae3e79ac9a",
+                      "sizeBytes":  1116968,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.ComponentModel.TypeConverter.dll",
+                      "sha256":  "92b9f79d94f26d43cb21f85b35df3594a432fd5bbac1ba14eeeea2a5dee54a72",
+                      "sizeBytes":  874320,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Console.dll",
+                      "sha256":  "84d095cc6af8658cbce1654bb9a52c72b05cd053b26042a2b29d52ba0b47444f",
+                      "sizeBytes":  88912,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Data.Common.dll",
+                      "sha256":  "bbe517b189807831806ed6324ab25a7cecb5f1983c7a948adbae2da37bae1dc9",
+                      "sizeBytes":  3229008,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.ComponentModel.dll",
+                      "sha256":  "11f16e1889c650d4491fff2588ce0661911813fa2961f80442ba7bc8ae6164c6",
+                      "sizeBytes":  17704,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.ComponentModel.EventBasedAsync.dll",
+                      "sha256":  "80c49cb75cfbd8173bb8224b415c262d141cd72fbe84064b7a9203c9dca14549",
+                      "sizeBytes":  39248,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.ComponentModel.Primitives.dll",
+                      "sha256":  "4765d4a6397f8fc8af4d3edcf8cc5afb086e078d874e951db65b5c9282fe954c",
+                      "sizeBytes":  80208,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/Microsoft.Win32.Registry.dll",
+                      "sha256":  "728650d2cc548ca75f38b9ee20b4ffad84392e16eeb43c164d873c39652d85e0",
+                      "sizeBytes":  34600,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Xml.ReaderWriter.dll",
+                      "sha256":  "d344e47aad7962c60354df3fad5fb5c4ea90485090b4aa6259fd476b39754615",
+                      "sizeBytes":  21800,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Xml.Serialization.dll",
+                      "sha256":  "78abbf53c26a577e3c3f39aa42c0b307467c5c69bebe42082b429e7b0219d519",
+                      "sizeBytes":  16208,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Xml.XDocument.dll",
+                      "sha256":  "30575a566b1e67523c6c072b184c69531f6a651d292f28291a31b0888e882748",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Windows.dll",
+                      "sha256":  "01a891ca7fdf7510ed92fc64c5bd6993444be58f06af5a1b9b80452370e3b601",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Xml.dll",
+                      "sha256":  "16bfb936f60f5a4f11f6bde93f6f64251b79dc3ab04a9506c304e854e3c33a94",
+                      "sizeBytes":  23336,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Xml.Linq.dll",
+                      "sha256":  "4575a75c2b3b5b53c1053c93e7ef63cd8a77fbd1911cc381032bd96271cb7cee",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/WindowsBase.dll",
+                      "sha256":  "ab613d393c826047b9f5df78c17be169693d2ff8d3022891d3f8ae310a46ab12",
+                      "sizeBytes":  16208,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/Microsoft.CSharp.dll",
+                      "sha256":  "862e33f5a212ac359804a84ad8e21fddc3b76ab3f9430ae35b61ce2a6eb3846c",
+                      "sizeBytes":  893224,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/Microsoft.VisualBasic.Core.dll",
+                      "sha256":  "3ce54145f65c0350c24add997ad86011ce805ec8b5a427e4ce6ccae2c6f810df",
+                      "sizeBytes":  1335120,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Xml.XmlDocument.dll",
+                      "sha256":  "cd900bcb555ea28724a4ec5c4062ee8803d294a530b66543ddaef83705e22e69",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Xml.XmlSerializer.dll",
+                      "sha256":  "97f75551ff742675618504e3f30e233cf6de4359601a2c21172cdd0790b74e47",
+                      "sizeBytes":  17704,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Xml.XPath.dll",
+                      "sha256":  "e2eb85fda8b452081efb02cae3b17b9bd86459133a64a43338e1f77ff3f69573",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.Loader.dll",
+                      "sha256":  "d7f715def36718ab063186cce33757b12b240e03d7ab40f2db4bd3a57ee27326",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Core.dll",
+                      "sha256":  "abe2f716f442fbe7aa47a7270e8d4257b32ffe2f09a0394796506ce7e9ff251b",
+                      "sizeBytes":  23376,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Data.DataSetExtensions.dll",
+                      "sha256":  "aa2f764fb586a8ca97a5d1b52684ef728f75d9879066f9ae6e5a2ce9e402897d",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Data.dll",
+                      "sha256":  "6fc61c552cd7e6da4ba71df3f1cb16209f1a0d719b0e2b5e21d5e1da77dbe195",
+                      "sizeBytes":  25384,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Buffers.dll",
+                      "sha256":  "d6e82b1b93ae14c9181e728748f1da00bbde53a95a2037c82839d22e2e77d8b2",
+                      "sizeBytes":  15144,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.ComponentModel.DataAnnotations.dll",
+                      "sha256":  "c3105b974144c7e6c081a8f6e95a0b8f7db5087c0b3b0b7fd03e1419e6628b7f",
+                      "sizeBytes":  16680,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Configuration.dll",
+                      "sha256":  "01a45494454cd2b9361c14cc9f248195e62963fa28afefdfe2881c4f555671f3",
+                      "sizeBytes":  19240,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Diagnostics.Tracing.dll",
+                      "sha256":  "860a263356d941bf1d588bd37ea4c40a52388195439fc88c98824ce1c2460afd",
+                      "sizeBytes":  16208,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.dll",
+                      "sha256":  "14489cdbd444f49316ff0edae6c199db088229e1b4d436137fb09a33484bd04f",
+                      "sizeBytes":  50472,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Drawing.dll",
+                      "sha256":  "152526d2fb24354135d7ef835250169c545f33b004cf21d8ffb9cb902b041d0a",
+                      "sizeBytes":  20264,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Diagnostics.Contracts.dll",
+                      "sha256":  "ba4a1817a65b20e90ed01c03fd7f6eb05db868522938e5198831d0a87f24f4e4",
+                      "sizeBytes":  16168,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Diagnostics.Debug.dll",
+                      "sha256":  "6e1c5b0ea1f827ff23d1e0bd4fa2d16ce7f9372c314af1cf547327e330ea24c9",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Diagnostics.Tools.dll",
+                      "sha256":  "838f50e2b40c3bbf70caa28e83cb5b9d36f6c5134f3d53e1b8ef7addc0fc7b98",
+                      "sizeBytes":  15184,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.AppContext.dll",
+                      "sha256":  "146fc49e0e70dff543fd65e3f654df907e236c229252ffa9ac93823630c3e923",
+                      "sizeBytes":  15144,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/libSystem.IO.Compression.Native.so",
+                      "sha256":  "80b5a418e4b63d6476edea8310aa457b1830078fac26a16468bf5ec439843823",
+                      "sizeBytes":  758968,
+                      "executable":  true
+                  },
+                  {
+                      "relativePath":  "runtime/libSystem.Native.so",
+                      "sha256":  "1dca071b1a3e967f39c1ad68012aecbf4bd8fd061f6ea7fb3d84a0980a5a7106",
+                      "sizeBytes":  104064,
+                      "executable":  true
+                  },
+                  {
+                      "relativePath":  "runtime/libSystem.Security.Cryptography.Native.Android.so",
+                      "sha256":  "72107d2250fd4870bd6e64e535519a1b32a2836f022d3c1f62ec71c56b87f3ba",
+                      "sizeBytes":  165776,
+                      "executable":  true
+                  },
+                  {
+                      "relativePath":  "runtime/libclrjit.so",
+                      "sha256":  "b101e52c480fbbc658cc6f82e69a756f07dd28188a47c1fdcf164b4a5ef34983",
+                      "sizeBytes":  3179616,
+                      "executable":  true
+                  },
+                  {
+                      "relativePath":  "runtime/libcoreclr.so",
+                      "sha256":  "011ccd4859b923e7d78add9eb0f7e273049fa54414bae252eea65d46b585aec3",
+                      "sizeBytes":  6225552,
+                      "executable":  true
+                  },
+                  {
+                      "relativePath":  "runtime/libSystem.Globalization.Native.so",
+                      "sha256":  "406e6b0d4853f64796bc7862fc209b484fae52d6cf250b26174150fa81a1d616",
+                      "sizeBytes":  71936,
+                      "executable":  true
+                  },
+                  {
+                      "relativePath":  "runtime/Microsoft.Win32.Primitives.dll",
+                      "sha256":  "3bbfd1abde8e20afbb05dfb33bfb253ca10d10c3ed130859ac53a08fc2f09dd6",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/mscorlib.dll",
+                      "sha256":  "4bbde52fcdadd8bebd670157773625236170c2b1ad6c81d380b3453b3278eff5",
+                      "sizeBytes":  59728,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/netstandard.dll",
+                      "sha256":  "f0e723843c87a746f1f94fff2304120211a8dee5e82c1c2b92dc9789a88aff87",
+                      "sizeBytes":  100648,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/libSystem.Security.Cryptography.Native.Android.dex",
+                      "sha256":  "d9447db68e4f0a6ddbc4d66bba62e590c2618e646e92a2c19e05f7ac1206482a",
+                      "sizeBytes":  5024,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Private.CoreLib.dll",
+                      "sha256":  "875b2f12f90d82705498781948f0cef95c12221437c05c6f4686529a2aab2432",
+                      "sizeBytes":  17091368,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/Microsoft.VisualBasic.dll",
+                      "sha256":  "0de9ebcef19ec1006e40f6dd47f34fcc4384aea0412467f38c6bb5b4d2d540b9",
+                      "sizeBytes":  17232,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Dynamic.Runtime.dll",
+                      "sha256":  "b96370873b3697b70a1b486f517b845c29292a4895ea96ca395cf90755a1b2a0",
+                      "sizeBytes":  16168,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Reflection.Primitives.dll",
+                      "sha256":  "b3a5651e511292af4fb2984ba6c9781384af064e7a47addaea57c6595a65c9a0",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Resources.Reader.dll",
+                      "sha256":  "fa9fc83ed3efa8e6f1bae85ca2d393e8319f2d08589533540d0455279acb71db",
+                      "sizeBytes":  15184,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Resources.ResourceManager.dll",
+                      "sha256":  "d0181009fa26db3a8aa969044c3312804f08d7622a55d47e0618ffcad58bcfeb",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Reflection.Emit.ILGeneration.dll",
+                      "sha256":  "8ce6741383b80cbb620213050c6bc5eb93fad169f5a57e426fa189e4561b8603",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Reflection.Emit.Lightweight.dll",
+                      "sha256":  "3257295214db541d1120b5bf66287f8d704e43d5a9c4841113b519ec5a223094",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Reflection.Extensions.dll",
+                      "sha256":  "f0be7206fe5192bca026bef0ec177f22b490c9049e1362556ad71a75dc3253e8",
+                      "sizeBytes":  15144,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.Handles.dll",
+                      "sha256":  "6f7052d4a2229a511ff71889614585d8e8567f1f3acfd68bf144b36be77907dd",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.InteropServices.RuntimeInformation.dll",
+                      "sha256":  "a03259b3641e5dc1db1aa3f65c9df0f86bc6c1ca18738a02d3c9ad8d0f75ab56",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.Intrinsics.dll",
+                      "sha256":  "aafd36457f20fec341cdd0f941ecdb3596a8a15f7a5ce1f3ebc2c9e182e3dfa1",
+                      "sizeBytes":  17192,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.CompilerServices.Unsafe.dll",
+                      "sha256":  "be6becc8a797252c9ec25c77ec3fa0e1e177959687817f377b0e348b75da6b4d",
+                      "sizeBytes":  15184,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.dll",
+                      "sha256":  "b4cdd1fbf3385130503db04367c597561336b3df5334668f901ad40b44660eee",
+                      "sizeBytes":  44840,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.Extensions.dll",
+                      "sha256":  "83e86af946af035fb6871638e1ec286b43713200787591640b9d322595793428",
+                      "sizeBytes":  17704,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Reflection.dll",
+                      "sha256":  "3118d92c68c6d20bbf41d12fff60357ea6ad2c91a4b71d4c83339d0622784d50",
+                      "sizeBytes":  16208,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.Compression.FileSystem.dll",
+                      "sha256":  "559914c283f3c8e7467162426eb178cf3ad9f9e723ab7cba49cc9e83dacfffda",
+                      "sizeBytes":  15184,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.dll",
+                      "sha256":  "0715ba6b4def93e2dcee0f4ff65a47bc1ad4f1c4cdd74330e12b1ad8443fc486",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.FileSystem.dll",
+                      "sha256":  "d66e77b5a408a8e76a541a92b2375c6a7765c7f257cb700adc1efc5844df1080",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Globalization.Calendars.dll",
+                      "sha256":  "2e9cbd63ce3d5295b6865b978a3803e063e95be4b0548dde97457e6a89dc849a",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Globalization.dll",
+                      "sha256":  "05d1145375f1672eb82fa4c76858894783ab04bb792939258056f6f9b80ed0b2",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Globalization.Extensions.dll",
+                      "sha256":  "7cc846202c2b9c589301810f8749588f40ef2df392bb488de833c2de05021146",
+                      "sizeBytes":  15184,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.ServicePoint.dll",
+                      "sha256":  "374330697f0e5245d49eb8c48f0d8f57c0a9d60806b9355f2528713e183d2267",
+                      "sizeBytes":  15184,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Numerics.dll",
+                      "sha256":  "60a1193fa6b33bb492b00b326743bfc23a0898b451bbdb5eb129121de5d9eb36",
+                      "sizeBytes":  15184,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Numerics.Vectors.dll",
+                      "sha256":  "bb3ab6cfd79af01c34eb1cb6d4651d735eaa1ef288ae29b776a50d779a6fd648",
+                      "sizeBytes":  15656,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.FileSystem.Primitives.dll",
+                      "sha256":  "337e39b4cf7e093e7b8b9d6e67e42fb627ec5ce44244ebc3be068678690bfd43",
+                      "sizeBytes":  15144,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.UnmanagedMemoryStream.dll",
+                      "sha256":  "636923fa2d97fdfd77ae6aa0751bff6edc6b86f4cb1a3f013cf3e091d0cc257b",
+                      "sizeBytes":  15696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.dll",
+                      "sha256":  "896ae27807f47469b180af2b73aca4a9ba708576f35ec1498bd7e88f6923a67b",
+                      "sizeBytes":  17192,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Threading.AccessControl.dll",
+                      "sha256":  "12e833b1bdbf7d108cef3232514f9a0bdf99602c02bd77acdde3ea4ac4b9e83a",
+                      "sizeBytes":  35112,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Threading.Channels.dll",
+                      "sha256":  "1c0549b0f2ebc3cce595996fe5e811025e70f2d4e8f01a08707282702d8ade4b",
+                      "sizeBytes":  165712,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Threading.dll",
+                      "sha256":  "2a6fed3063670fe81d5c7c4ef06d02bd6a204030a3dca156e4e3082ffbe0e017",
+                      "sizeBytes":  80680,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Text.Encodings.Web.dll",
+                      "sha256":  "f7749f47b22c1d34774e332d78ab49876495f9b492c4cce444cd2817c1f2fc74",
+                      "sizeBytes":  122152,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Text.Json.dll",
+                      "sha256":  "adfb7a4dce38377284fdbb45b82b3176c00cf8c34537b0596545cf1fc6ad1929",
+                      "sizeBytes":  2102056,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Text.RegularExpressions.dll",
+                      "sha256":  "4c6eb33073837cc0570334c57119205b5966eae848310f8b40fc30e3e10d2d9e",
+                      "sizeBytes":  1159464,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Web.HttpUtility.dll",
+                      "sha256":  "50b1981a8d250b3cb0641949be992f73c040fef74e0ce3e818547f2166b993ba",
+                      "sizeBytes":  57128,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Xml.XPath.XDocument.dll",
+                      "sha256":  "d89916a0ad7305f66e2a9209f25dd0ae40bf1ff9991c59eb84b56eb70745b298",
+                      "sizeBytes":  17232,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/0Harmony.dll",
+                      "sha256":  "6c898933b52149e8bcf6722305c7e4d94add47c9e53b364096f91721624c0877",
+                      "sizeBytes":  264192,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Threading.Tasks.Dataflow.dll",
+                      "sha256":  "28b14a51d726a2296d4d2f8cda73d907071c356fe1bd358eb9d335d0bb23312f",
+                      "sizeBytes":  532776,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Threading.Tasks.Parallel.dll",
+                      "sha256":  "5372654c8aa252d3f60102bea0f3ac57d16673d10dfcb952aba935e595ce5741",
+                      "sizeBytes":  134480,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Transactions.Local.dll",
+                      "sha256":  "4e2178ff3ae43efed0ffe55c0120bb0f4df8adb0df389ebf2afafeba08cc4dcc",
+                      "sizeBytes":  401192,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Text.Encoding.CodePages.dll",
+                      "sha256":  "587528566529b6c1ea9d07a073f78d2723a541121e40fe9b52e0f0fb940e2176",
+                      "sizeBytes":  869200,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.InteropServices.dll",
+                      "sha256":  "d989c10bd09cf8f49531926fd49774486e31902f44c0d4753f2e4bdeb93da73c",
+                      "sizeBytes":  111400,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.InteropServices.JavaScript.dll",
+                      "sha256":  "4f54dd2b5dde6220694e6d5b5e7cd44bb71d8fa8e7e443941203b50c1cd92680",
+                      "sizeBytes":  40232,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.Numerics.dll",
+                      "sha256":  "7f5537a6c47e8feff8616c19dbe8977764623cf551cd69e4e8d2bfbb97ff1109",
+                      "sizeBytes":  366888,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Reflection.TypeExtensions.dll",
+                      "sha256":  "58ee5460a376383dcaf59189838010d656b1c2a4d0b0f9fe303b6119b47e7b5e",
+                      "sizeBytes":  34640,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Resources.Writer.dll",
+                      "sha256":  "8f2a8a37b8dd8937c3ae93ced98489eee6ffdc564cb2d393d177806e0a2ef112",
+                      "sizeBytes":  45864,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.CompilerServices.VisualC.dll",
+                      "sha256":  "3124eb8d4149878b520d734751636374d20cc06a9c1fbe9db4cff7bbf2f5480a",
+                      "sizeBytes":  19280,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.Claims.dll",
+                      "sha256":  "65230b4b6ebc39c5ed7524fbe860021ab7fe98653939b04781998105cc72c051",
+                      "sizeBytes":  102696,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.Cryptography.dll",
+                      "sha256":  "4e80a926415f3e6db9c00390360956461a03bc812e8355a21ead9a3d246f29f6",
+                      "sizeBytes":  2505000,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.Principal.Windows.dll",
+                      "sha256":  "13615da0418e7e856dc5cf6966e33d65fc0ef28c88e474d1a663879fc7b7c9dd",
+                      "sizeBytes":  39208,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.Serialization.Formatters.dll",
+                      "sha256":  "ffa3a57a77a6bf383c6fc2fa78102b5baec3461dd9e5d50e20bbcec950d918d2",
+                      "sizeBytes":  129320,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Runtime.Serialization.Primitives.dll",
+                      "sha256":  "7de0864692273f5d2f09ee7217c689e69ee6b684671a31205d4af523ecc6c2b3",
+                      "sizeBytes":  30504,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Security.AccessControl.dll",
+                      "sha256":  "538b146871ab5583e89379c6c2710ec9b79812ca43871c3048e911d5fabc8c8a",
+                      "sizeBytes":  60200,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/BepInEx.Core.dll",
+                      "sha256":  "087d8a85dc7d3946d603a4094e1ad1295973f6e278d3c4e18e79e8c8241d9086",
+                      "sizeBytes":  111616,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Assembly-CSharp.dll",
+                      "sha256":  "8e712d804956b55fa0006cf7aee0a40fa3e9224971767872ce9ad4be6d6f4285",
+                      "sizeBytes":  8186880,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Assembly-CSharp-firstpass.dll",
+                      "sha256":  "213ce735c721b3183794bad9b0cbea6e593a9a3a0bdfbc99bfe10bc41c74adde",
+                      "sizeBytes":  4434432,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/CsvHelper.dll",
+                      "sha256":  "35d0b0b911fec666434c8a58560e0ddb524e31fba0325155351c2edf9e8b519e",
+                      "sizeBytes":  75264,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/__Generated.dll",
+                      "sha256":  "ebf66290d5d8e5905dda744dfba15447d698d0d3a4aeacf26d3667ee0a740c6b",
+                      "sizeBytes":  4096,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/AddressablesPlayAssetDelivery.dll",
+                      "sha256":  "e2d3ece16c1d75f8f2368fcce022ccefc2ff59c80c56ebc0f5754d54a8be2d03",
+                      "sizeBytes":  27648,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/AmongUsCaching.dll",
+                      "sha256":  "6f99ca63162f4b331dfc8b0b3825721b342d71f7fe392443182cbdcb4d8e3a98",
+                      "sizeBytes":  12288,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2CppSystem.Configuration.dll",
+                      "sha256":  "3520e2a68151e8a30fd1970aa7d452391f43346c05bc426b237b6aedb58ab86d",
+                      "sizeBytes":  14848,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2CppSystem.Core.dll",
+                      "sha256":  "c7f5f2d5c2173c2d25a4f378ee1c33130dfe496fabc7ce93f23595fdf19ab1b7",
+                      "sizeBytes":  1623040,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2CppSystem.Data.dll",
+                      "sha256":  "c6170edf07e5476cdcd5d919a0b2221a9301c206281ffdc853f1600808773d09",
+                      "sizeBytes":  1037312,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Hazel.dll",
+                      "sha256":  "f1d7c1775f47eb14095ffe658786bfb996c97200a349a1e38b69d947e5e25a3e",
+                      "sizeBytes":  162816,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2CppMono.Security.dll",
+                      "sha256":  "84172c0f47d121d580bb7c36af5851c22f20653bd5b5740e96e80a90628197d9",
+                      "sizeBytes":  272384,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "BepInEx/interop/Il2Cppmscorlib.dll",
+                      "sha256":  "eb38ff49d463ea62f8a22300b38eb150bfc559bd776aa44346e8a2524e4c529c",
+                      "sizeBytes":  5256192,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/SemanticVersioning.dll",
+                      "sha256":  "a5b57607225a0ebde049e93469f49e5b2d07a7d602a03864ce3a72ccf57103a2",
+                      "sizeBytes":  34816,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/CrewCore.Host.dll",
+                      "sha256":  "237253b5211f65e723a09759cded0661482f6fd49a79225aa2594a6a90eadf46",
+                      "sizeBytes":  92672,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/Il2CppInterop.Common.dll",
+                      "sha256":  "6d8df18b3fe8181a4595865a1d85a52dd46ef7cc3f4dbc57a329f5c40a7a22a6",
+                      "sizeBytes":  40448,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/Il2CppInterop.HarmonySupport.dll",
+                      "sha256":  "9f3456792abc175753c5b2682dc3c85a79d4a68c4ba6385a4b78966f00b0e1f2",
+                      "sizeBytes":  24576,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/BepInEx.Preloader.Core.dll",
+                      "sha256":  "e7956b2e3ebec5f5297a9ac5753636d7adad1a316106f16a38b3b7fcb94622b4",
+                      "sizeBytes":  41984,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/BepInEx.Unity.Common.dll",
+                      "sha256":  "fd5de97d5da177861e8761492de6d69e09f057d1130c77afeed4abe840e5d697",
+                      "sizeBytes":  7680,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/BepInEx.Unity.IL2CPP.dll",
+                      "sha256":  "4fbea66d412eae09709426ab32cf64af7c330c7bfa968349fdc4e41035c27b2f",
+                      "sizeBytes":  61440,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/Mono.Cecil.Rocks.dll",
+                      "sha256":  "273292babd45f9f34de5054bd9cdfe1d859a7dbf6f4ad5974fe4ead70698ed5b",
+                      "sizeBytes":  24576,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/MonoMod.RuntimeDetour.dll",
+                      "sha256":  "ca675e4094697fc0d14d074bc7f40d1106f7b48e1fd6be60d2711c3e0d9b0a29",
+                      "sizeBytes":  112640,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/MonoMod.Utils.dll",
+                      "sha256":  "d6e16a47c06c02e62d2aab3d5f24a2f79db96c0cd8d386f13774745a002160b7",
+                      "sizeBytes":  193024,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/Il2CppInterop.Runtime.dll",
+                      "sha256":  "e4badd01da4a5e6251a040f683f96eb3635e6e4783f761946436ad04471f81f0",
+                      "sizeBytes":  275456,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/Microsoft.Extensions.Logging.Abstractions.dll",
+                      "sha256":  "c3e73ec5f2e1f10200c25ba1ba0c8f73cb0fbc09a6202fd44f19ee813ece89da",
+                      "sizeBytes":  62064,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "managed/Mono.Cecil.dll",
+                      "sha256":  "769a59793d4b8885bbbfbc5aee8f57a0d4e34d275c56c60c03994309b87f67e9",
+                      "sizeBytes":  356864,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Reflection.Metadata.dll",
+                      "sha256":  "f94acda112067b070a7827ef117a812d383c33fede54a66f7bd5ade7c2ff960d",
+                      "sizeBytes":  1276200,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.MemoryMappedFiles.dll",
+                      "sha256":  "87d866e65b0be74e8d19cddcb66991754ef37d2e249e6b1af2117ba4e59deb1f",
+                      "sizeBytes":  97064,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.Pipelines.dll",
+                      "sha256":  "335c5d9026726295f8c9ad979881fca8da04ec185534bffeb02727882570ee35",
+                      "sizeBytes":  197928,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.Pipes.AccessControl.dll",
+                      "sha256":  "087039e0573b3b1f726cbd5729390b73e75f979982e402ef2886e6cc546964e6",
+                      "sizeBytes":  24872,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.FileSystem.DriveInfo.dll",
+                      "sha256":  "c9bca19130cf270cdaf11339eab24316c3d0de4eb5a517aeae896d56f87fa27f",
+                      "sizeBytes":  91944,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.FileSystem.Watcher.dll",
+                      "sha256":  "9faee6763ea3ed25908856632395bd14c9c4877b42a6dcb8de8eec42b247a791",
+                      "sizeBytes":  113960,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.IsolatedStorage.dll",
+                      "sha256":  "427ee352e608ae29e97861ced0ccfeaf6e1e4c0261bed0091f18dcd0004b056a",
+                      "sizeBytes":  82728,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Linq.Expressions.dll",
+                      "sha256":  "121ad812bd6f24e476c1630a37a9dd4bedca65f63ab7e0e22598ffa80bbd2deb",
+                      "sizeBytes":  4650792,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Linq.Parallel.dll",
+                      "sha256":  "c8e90b25cb5b1fd184caa5a54fba0238586f6d516305ff8834fa534c11210431",
+                      "sizeBytes":  892712,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Linq.Queryable.dll",
+                      "sha256":  "56546b417108400926d664794bac72a79917d203eadeb1f13aaa5a2bc04dfa1d",
+                      "sizeBytes":  213800,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.Pipes.dll",
+                      "sha256":  "b95b6c054931a97eb28389eb637d953f653cb4411136750a3e343fda044638d1",
+                      "sizeBytes":  146216,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Linq.AsyncEnumerable.dll",
+                      "sha256":  "f53bfcc36b0ed795b4b42c6ba8bfb14b32349b5492d39020c419ae55b2333f2d",
+                      "sizeBytes":  1493328,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Linq.dll",
+                      "sha256":  "800b698eb059fa421a8913e03b4122a10626a6b84c46c482d9325673cb7aa899",
+                      "sizeBytes":  794448,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.FileSystem.AccessControl.dll",
+                      "sha256":  "7e6f6f40ff41912833dc1feec19049cefa4f48dcc62637a1e41fb03ef611f8b7",
+                      "sizeBytes":  33576,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Diagnostics.StackTrace.dll",
+                      "sha256":  "c39bd30496bb128a489707a49ba5cd468ba7b808d5800e1e1a3cce04ee2cc048",
+                      "sizeBytes":  36136,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Diagnostics.TextWriterTraceListener.dll",
+                      "sha256":  "dbf22aec81fe7d78e93310740fea98cf2120648b6a8ffe54162c56142a60fe1f",
+                      "sizeBytes":  65872,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Diagnostics.TraceSource.dll",
+                      "sha256":  "7d3ac5b5455310c8e6299d338795f0fb9435347ffabe57685f6348b90681b7fc",
+                      "sizeBytes":  151848,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Diagnostics.DiagnosticSource.dll",
+                      "sha256":  "d0826d407e11c16f101bad6b514eae5c5c87d99a5ef3b20d7f93d0f787617666",
+                      "sizeBytes":  558376,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Diagnostics.FileVersionInfo.dll",
+                      "sha256":  "60c64477a184220c49a1d9ae4f2bcbec5441717a3b87ff83d8555ee79942f6f0",
+                      "sizeBytes":  46416,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Diagnostics.Process.dll",
+                      "sha256":  "70d4aca81fcbb863f565b399ed1a86de6ba82ceec4b9c117b5c5679d1ed95670",
+                      "sizeBytes":  313128,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.Compression.Brotli.dll",
+                      "sha256":  "962b2e726c084b43a0a393936fe59f951d60aab43409b9543d32c487eb1b4631",
+                      "sizeBytes":  83240,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.Compression.dll",
+                      "sha256":  "c01b588901f09a31e5bde70f955e05b4af5d934436a061c26067fa6e6affee23",
+                      "sizeBytes":  464208,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.IO.Compression.ZipFile.dll",
+                      "sha256":  "596e4dd39c7a5a3b1f2abd224447a7e8d9a0f84619e566f25d9f4b39a7e732e0",
+                      "sizeBytes":  105808,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Drawing.Primitives.dll",
+                      "sha256":  "1cf5ceb2601664ef3e02eaa7a256e3d767466d94625da82d97623e133bb1a9c8",
+                      "sizeBytes":  128808,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Formats.Asn1.dll",
+                      "sha256":  "698b15fbcffe52503c9263865cd682d30b50303b5d7750c8684a4796c6ea576f",
+                      "sizeBytes":  250152,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Formats.Tar.dll",
+                      "sha256":  "4989b762ff4df18d5a9bbcd70a9aef595cc0e62324659b0a4c5a5ae89eb170e6",
+                      "sizeBytes":  310568,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Memory.dll",
+                      "sha256":  "7f2096a96217d04b596c898412270e30f1f5e9c4229e7d42904646032990e071",
+                      "sizeBytes":  164688,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.WebSockets.Client.dll",
+                      "sha256":  "4e88c53e4b2a5b3ddc16269e9acf50d69517c7ddbc4c92ba00bbd892eb9f3ff6",
+                      "sizeBytes":  100136,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.WebSockets.dll",
+                      "sha256":  "5103268f8ff2cdbf4ee261b1fdf72283315e0ef2a5989c48a47938bdcde36fe5",
+                      "sizeBytes":  259880,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.ObjectModel.dll",
+                      "sha256":  "921a1e9538b4f2e19ee39b9013a57f9de91be5671ea1f9ec297371fece22e1ed",
+                      "sizeBytes":  77608,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.WebClient.dll",
+                      "sha256":  "3f754d01f8b60565ee6e604e71fbb845d807e64a4a812de791b7fd9768a98af2",
+                      "sizeBytes":  176424,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.WebHeaderCollection.dll",
+                      "sha256":  "0c69725ae952c8ccfec7dae33749daed51233ecfd723b8f75c1d9c583e772768",
+                      "sizeBytes":  62288,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.WebProxy.dll",
+                      "sha256":  "1e421878e04856cb64a75aab4d2125ca6afabe459c61592663b0f353dd29496d",
+                      "sizeBytes":  35112,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Private.Xml.Linq.dll",
+                      "sha256":  "eeb96cc13b329308df926ceba9deb575325479b9830d670b386cdb52c17a49bd",
+                      "sizeBytes":  441168,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Reflection.DispatchProxy.dll",
+                      "sha256":  "bbd0456f037eac2fa14bedfdda137919a97bc6730e98079d41f3fee9abadfe31",
+                      "sizeBytes":  73000,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Reflection.Emit.dll",
+                      "sha256":  "7be006479129a5363c98abe603b59129fcc1f8705b840a0fd240baab909b75d4",
+                      "sizeBytes":  344400,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Private.DataContractSerialization.dll",
+                      "sha256":  "a18bc6a6e765e0a578bea712c57582645e368b3c6725f526f957a494095ff0f2",
+                      "sizeBytes":  2397520,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Private.Uri.dll",
+                      "sha256":  "9b7c1ea63bd1ff34ac8ee98181c290645b66101f49a963b14a1b68ad7dac565a",
+                      "sizeBytes":  265512,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Private.Xml.dll",
+                      "sha256":  "73e3ad84e7603375568e0c0bab29aa5322cb3d79d6c1edd67afbfa21d19efb30",
+                      "sizeBytes":  9003816,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.Sockets.dll",
+                      "sha256":  "60caf58aa6a2908ea1e1f6fc3f33fbf2698ce3b414410d7ad4e887c6ca081f36",
+                      "sizeBytes":  702288,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.Mail.dll",
+                      "sha256":  "987c66579e990159053b86973d6fe0ec5733b2f9d73001e12c3de3fceb1fbfa0",
+                      "sizeBytes":  544592,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.NameResolution.dll",
+                      "sha256":  "ff82abec3025df402c428f792b6f3e0c174b0577ba327531f59e3e808b2040c9",
+                      "sizeBytes":  110376,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.NetworkInformation.dll",
+                      "sha256":  "27dc8278a12e9013eaa987e3af83a5cfef9e37f7fefb478b28a4635aae0ef0ac",
+                      "sizeBytes":  116008,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.Http.dll",
+                      "sha256":  "1460c0ae0a93ccfc6b62b52484f551e1cebfea8205740f544756008a907495de",
+                      "sizeBytes":  1942824,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.Http.Json.dll",
+                      "sha256":  "b0c603b83d8d15a60e8eaf0102f75789453dfa486586f58010eb05064e58df9f",
+                      "sizeBytes":  129832,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.HttpListener.dll",
+                      "sha256":  "6d62a3e78e9daf7af34808b621f15304359427ae962d907c2a80eff0e4062fd5",
+                      "sizeBytes":  329512,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.Requests.dll",
+                      "sha256":  "d1894aa665cbf6a0481555cb0d2f5580cf1400de6596fa97ebe14e48af181d8b",
+                      "sizeBytes":  420648,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.Security.dll",
+                      "sha256":  "0051b48b85a0540fac9f8256a4cc010f7cc207c06276d5de5f575f4507ac7a64",
+                      "sizeBytes":  690984,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.ServerSentEvents.dll",
+                      "sha256":  "c1e88e50ce089440bc6402b331595b05be45dd5ed3e74f2a32c34f6a5a527f02",
+                      "sizeBytes":  77608,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.Ping.dll",
+                      "sha256":  "8030bfef9e52a59aec01c82fa6adf7879a3831f4ba47132995fdeb9b7f82019d",
+                      "sizeBytes":  116048,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.Primitives.dll",
+                      "sha256":  "7310fc2bca74458a249c7fcf473a88e93335f2bef9c8e643a35dd090e03fe5d2",
+                      "sizeBytes":  245032,
+                      "executable":  false
+                  },
+                  {
+                      "relativePath":  "runtime/System.Net.Quic.dll",
+                      "sha256":  "a44d7466758f1c2f3693f74c265b358daf26ed75ea8ca90d2540d4a4e7fa6ba0",
+                      "sizeBytes":  398632,
+                      "executable":  false
+                  }
+              ]
+}

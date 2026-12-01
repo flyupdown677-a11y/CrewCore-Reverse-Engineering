@@ -50,3 +50,8 @@ Powered by **BepInEx** and IL2CPP interop assemblies, loading plugins into *Amon
 This repository also includes the corresponding source code and modification patches recovered from the APK's assets:
 - `source/`: CrewCore corresponding source code (build scripts, C# projects, and adapters).
 - `source/modifications/`: APK modification patches and scripts.
+
+## Decompiled Android & Managed Source Code
+The repository now contains the fully decompiled Java/Kotlin source code (decompiled with JADX) and payload components:
+- `android-app/sources/`: Full decompiled Java source code for CrewCore APK (`dev.crewcore.*`).
+- `payload-extracted/`: Extracted BepInEx plugins, managed interop assemblies, and game mods (`CrewCore.Host.dll`, `MimiCorePet`, `AccountBridge`, etc.).
