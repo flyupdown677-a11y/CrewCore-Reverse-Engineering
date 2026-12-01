@@ -45,3 +45,8 @@ Powered by **BepInEx** and IL2CPP interop assemblies, loading plugins into *Amon
 
 ---
 *Analyzed using REA (Reverse Engineer Anything) and Apktool.*
+
+## Included Source Code & Modifications
+This repository also includes the corresponding source code and modification patches recovered from the APK's assets:
+- `source/`: CrewCore corresponding source code (build scripts, C# projects, and adapters).
+- `source/modifications/`: APK modification patches and scripts.

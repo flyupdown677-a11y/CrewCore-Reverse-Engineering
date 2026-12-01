@@ -1,0 +1,41 @@
+CrewCore V3 - what CrewCore changed in each third-party component
+================================================================
+
+This is the statement of modification required by LGPL-2.1 section 2(a), LGPL-3.0 (through GPL-3.0
+section 5(a)) and Apache-2.0 section 4(b). It is NOT the corresponding source: the complete source of
+every copyleft component is available under the written offer in licenses/source-offer.txt, and a
+statement of changes does not replace it.
+
+Measured against this build, not remembered: the whole repository contains exactly one modified
+third-party source file, and the framework build records sourcePatchesApplied = 0.
+
+1. BepInEx v6.0.0-pre.2 - LGPL-2.1-only - MODIFIED, one file
+   53625800b86f6c68751445248260edf0b27a71c2
+   BepInEx--AsmToCecilConverter.cs in this archive is the complete modified file.
+   What changed: the AsmToCecilConverter type is private inside BepInEx.Unity.IL2CPP. CrewCore needs
+   it directly, so it was adapted into a standalone source-preserved file. No BepInEx source file in
+   the pinned tree is patched; this is an additional file compiled into CrewCore's own host.
+
+2. Il2CppInterop 1.4.6-ci.426 - LGPL-3.0-only - NOT MODIFIED
+   56bf1dadede34de71f5a8f5812e7063ff553c90b
+   No Il2CppInterop source file is changed and the shipped Il2CppInterop.Runtime.dll is byte-identical
+   to the published package. Where its behaviour has to differ on Android/AArch64 - a platform
+   upstream does not support - the difference is produced at RUNTIME from CrewCore's own host, by
+   reflection and by Harmony/MonoMod patches over the shipped assembly. Those are CrewCore's code, not
+   Il2CppInterop's, and they are described in docs/REVISION3-PIN-AMENDMENTS.md amendments 13, 18, 24,
+   28 and 29. Stated here because "unmodified binary, different behaviour" is exactly the case a
+   reader deserves to be told about rather than left to discover.
+
+3. Dobby - Apache-2.0 - NOT MODIFIED
+   0932d69c320e786672361ab53825ba8f4245e9d3
+   native/src/dobby_managed_api.cpp is CrewCore's own shim over Dobby's public API - it is CrewCore
+   code, not a Dobby patch. Named here so a reader can check that for themselves.
+
+4. NOT MODIFIED, no source change of any kind:
+   MonoMod 22.5.1.1, HarmonyX 2.10.2, Mono.Cecil, SemanticVersioning,
+   Microsoft.Extensions.Logging.Abstractions, BouncyCastle.Cryptography,
+   Microsoft .NET runtime 10.0.11, Kotlin standard library.
+
+5. Generated, not third-party source: BepInEx/interop/*.dll in the payload are produced at build time
+   by CrewCore's own pipeline (Cpp2IL + Il2CppInterop.Generator) from the game the user already owns.
+   They are outputs of tools, not redistributed upstream code.
